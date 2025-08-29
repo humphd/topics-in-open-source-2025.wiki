@@ -239,3 +239,11 @@ You will be graded on the following:
 * Source code implements at least 2 optional features
 * Code is well-organized with good naming and comments
 * Blog post documents your experience building the tool and links to your repo
+* Add Info to Table Below
+
+## Submission
+
+When you have completed all the requirements above, please add your details to the table below.
+
+| Name              | Blog Post (URL)            | GitHub Repo (URL)                    |  Language    |
+|-------------------|----------------------------|--------------------------------------|--------------|
