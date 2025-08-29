@@ -1,0 +1,40 @@
+# Introduction
+
+Welcome to the Topics In Open Source wiki! All weekly notes, links, and submissions will happen via the wiki.
+
+You are welcome to edit or improve anything in the wiki.  Please respect other students' submissions to the wiki, and don't erase anything they add without talking to them first.
+
+## Weekly Notes
+
+1. [[Week 1|week-01]] - Course Intro
+2. Week 2 - Open Source Licensing, Intro to Git
+3. Week 3 - Git Branching, Cloning, Forking, Pull Requests
+4. Week 4 - Git Merge and Branch Workflows
+5. Week 5 - Git Remotes, Fetch and Pull
+6. Week 6 - Git Rebase
+7. Week 7 - Strategies for Reading Large Source Code
+8. Week 8 - Static Analysis Tooling
+9. Week 9 - Automated Testing
+10. Week 10 - CI/CD, Reproducible Dev Environments
+11. Week 11 - Automating Releases
+12. Week 12 - Git Bisect
+13. Week 14 - Code Review
+14. Week 14 - Course Conclusion
+
+## Labs
+
+1. [[Lab 1|lab-1]]
+
+## Releases
+
+1. [[Release 0.1|release-0.1]]
+
+## People
+
+Open Source is about community and people working together to solve complex problems together.  Being part of a community of software developers will help you write better code, and hopefully have more fun!
+
+Our community is made up of these amazing people:
+
+|Name | GitHub | Blog |
+|-----|--------|------|
+| David Humphrey | [humphd](https://github.com/humphd) | https://blog.humphd.org |
