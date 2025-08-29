@@ -23,7 +23,7 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 
 ## Labs
 
-1. [[Lab 1|lab-1]]
+Labs begin in Week 2.
 
 ## Releases
 
