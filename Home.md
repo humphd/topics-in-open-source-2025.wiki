@@ -38,3 +38,4 @@ Our community is made up of these amazing people:
 |Name | GitHub | Blog |
 |-----|--------|------|
 | David Humphrey | [humphd](https://github.com/humphd) | https://blog.humphd.org |
+| Elshad Humbatli | [ElshadHu](https://github.com/ElshadHu) | https://dev.to/elsad_humbetli_0971c995ce |
