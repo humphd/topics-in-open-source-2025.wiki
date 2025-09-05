@@ -41,3 +41,4 @@ Our community is made up of these amazing people:
 | Elshad Humbatli | [ElshadHu](https://github.com/ElshadHu) | https://dev.to/elsad_humbetli_0971c995ce |
 | Denis Cheung | [DenisC96](https://github.com/DenisC96) | https://dev.to/denisc96 |
 | Hitesh Sachdeva | [hsachdeva9](https://github.com/hsachdeva9) | https://dev.to/hsachdeva9 |
+| Kyle Homen | [kphero](https://github.com/kphero) | https://dev.to/kphero | 
