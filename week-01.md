@@ -43,7 +43,7 @@ Here are some questions for you to consider this week as you do your readings.  
 
 * Work on the **Readings** above and try to answer the **Questions** I've posed for you.
 * Join the **"OSD600 - Fall 2025"** Microsoft Team and come introduce yourself to us
-* Join the weekly Friday Group Meeting on Teams
+* Join the weekly Group Meeting on Teams (Thursdays at 10:45 am)
 * Create a [[blog for yourself and write your first post|blogging]] **before Friday at midnight**. Send Dave your blog URL and GitHub info by email.
 * Begin work on [[Release 0.1|release-0.1]] (**due by midnight on Sept 19**)
 * Start collaborating with your colleagues as you work on blogging and Release 0.1.  Make sure you don't try to tackle this alone, leverage our community and learn to "work open"!
