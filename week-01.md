@@ -20,7 +20,6 @@ We'll use these sessions as a time to connect, reflect on our work through the w
 * [Open Source at Seneca](https://opensource.com/education/14/8/600-students-educated-center-development-open-technology)
 * [Simon Willison on What to Blog About](https://simonwillison.net/2022/Nov/6/what-to-blog-about/?ref=micahwalter.com)
 * [Julia Evans on Measuring a Blog's Success](https://jvns.ca/blog/2018/02/20/measuring-blog-success/)
-* [Slack 101](https://slack.com/intl/en-ca/resources/slack-101)
 * [Map of GitHub](https://anvaka.github.io/map-of-github/#2/0/0) ([experimental visualization of 400K GitHub repos and their connections](https://github.com/anvaka/map-of-github#readme))
 
 ## Questions
