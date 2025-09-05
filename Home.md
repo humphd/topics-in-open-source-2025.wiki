@@ -42,3 +42,4 @@ Our community is made up of these amazing people:
 | Denis Cheung | [DenisC96](https://github.com/DenisC96) | https://dev.to/denisc96 |
 | Hitesh Sachdeva | [hsachdeva9](https://github.com/hsachdeva9) | https://dev.to/hsachdeva9 |
 | Kyle Homen | [kphero](https://github.com/kphero) | https://dev.to/kphero | 
+| Wen-Hao Yang | [whyang9701](https://github.com/whyang9701) | https://dev.to/whyang9701 |
