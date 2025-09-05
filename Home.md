@@ -43,3 +43,4 @@ Our community is made up of these amazing people:
 | Hitesh Sachdeva | [hsachdeva9](https://github.com/hsachdeva9) | https://dev.to/hsachdeva9 |
 | Kyle Homen | [kphero](https://github.com/kphero) | https://dev.to/kphero | 
 | Wen-Hao Yang | [whyang9701](https://github.com/whyang9701) | https://dev.to/whyang9701 |
+| Aubrey Du | [AubreyDDD](https://github.com/AubreyDDD) | https://dev.to/aubreyddd |
