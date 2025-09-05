@@ -45,3 +45,4 @@ Our community is made up of these amazing people:
 | Wen-Hao Yang | [whyang9701](https://github.com/whyang9701) | https://dev.to/whyang9701 |
 | Aubrey Du | [AubreyDDD](https://github.com/AubreyDDD) | https://dev.to/aubreyddd |
 | Steven Hur | [Jongwan93](https://github.com/Jongwan93) | https://dev.to/jongwan93 | 
+| Oleksandra Kordonets | [OleksandraKordonets](https://github.com/OleksandraKordonets) | https://dev.to/oleksandrakordonets |
