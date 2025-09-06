@@ -46,3 +46,4 @@ Our community is made up of these amazing people:
 | Aubrey Du | [AubreyDDD](https://github.com/AubreyDDD) | https://dev.to/aubreyddd |
 | Steven Hur | [Jongwan93](https://github.com/Jongwan93) | https://dev.to/jongwan93 | 
 | Oleksandra Kordonets | [OleksandraKordonets](https://github.com/OleksandraKordonets) | https://dev.to/oleksandrakordonets |
+| Dharam Ghevariya | [dharamghevariya](https://github.com/dharamghevariya) | https://dev.to/dharam_ghevariya_0d946c37 |
