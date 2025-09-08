@@ -50,3 +50,4 @@ Our community is made up of these amazing people:
 | Abhinav | [Abhinav1111003](https://github.com/Abhinav1111003) | https://dev.to/abhinavintech | 
 | Sheng-Lin Yang | [slyang08](https://github.com/slyang08) | https://dev.to/slyang08 |
 | Cynthia Fotso | [CynthiaFotso](https://github.com/CynthiaFotso) | https://dev.to/cynthia_f |
+| Karthika Krishnan | [kkrishnan10](https://github.com/kkrishnan10) | https://dev.to/kkrishnan10/ |
