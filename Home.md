@@ -49,3 +49,4 @@ Our community is made up of these amazing people:
 | Dharam Ghevariya | [dharamghevariya](https://github.com/dharamghevariya) | https://dev.to/dharam_ghevariya_0d946c37 |
 | Abhinav | [Abhinav1111003](https://github.com/Abhinav1111003) | https://dev.to/abhinavintech | 
 | Sheng-Lin Yang | [slyang08](https://github.com/slyang08) | https://dev.to/slyang08 |
+| Cynthia Fotso | [CynthiaFotso](https://github.com/CynthiaFotso) | https://dev.to/cynthia_f |
