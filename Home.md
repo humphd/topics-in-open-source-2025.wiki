@@ -51,3 +51,4 @@ Our community is made up of these amazing people:
 | Sheng-Lin Yang | [slyang08](https://github.com/slyang08) | https://dev.to/slyang08 |
 | Cynthia Fotso | [CynthiaFotso](https://github.com/CynthiaFotso) | https://dev.to/cynthia_f |
 | Karthika Krishnan | [kkrishnan10](https://github.com/kkrishnan10) | https://dev.to/kkrishnan10/ |
+| Abdulgafar Tajudeen | [Abdulgafar4](https://github.com/Abdulgafar4) | https://dev.to/tajudeen_abdulgafar_e0363 |
