@@ -53,3 +53,4 @@ Our community is made up of these amazing people:
 | Karthika Krishnan | [kkrishnan10](https://github.com/kkrishnan10) | https://dev.to/kkrishnan10/ |
 | Abdulgafar Tajudeen | [Abdulgafar4](https://github.com/Abdulgafar4) | https://dev.to/tajudeen_abdulgafar_e0363 |
 | David Rivera | [RiverDave](https://github.com/RiverDave) | https://dev.to/david_rivera_8d845b35931e |
+| Baihua Chen | [BHChen24](https://github.com/BHChen24) | https://www.parkerchenca.com/en |
