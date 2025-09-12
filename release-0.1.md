@@ -247,3 +247,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name              | Blog Post (URL)            | GitHub Repo (URL)                    |  Language    |
 |-------------------|----------------------------|--------------------------------------|--------------|
+Abdulgafar Tajudeen. [Blog](https://dev.to/tajudeen_abdulgafar_e0363/scratching-my-own-itch-building-a-tool-to-stop-copy-pasting-code-to-chatgpt-4ki0)          [Github](https://github.com/Abdulgafar4/repo-context-packager).          Typesrcipt
