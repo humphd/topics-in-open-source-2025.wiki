@@ -1,1 +1,0 @@
-| Karthika Krishnan | [OSD600 Lab 1](https://dev.to/kkrishnan10/osd600-lab-1-reviewing-code-in-the-open) | [Repository-Context-Packager](https://github.com/CynthiaFotso/Repository-Context-Packager) | [Stirling-PDF](https://github.com/kkrishnan10/Stirling-PDF) |  |
