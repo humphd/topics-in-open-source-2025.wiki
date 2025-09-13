@@ -1,1 +1,0 @@
-| Cynthia Fotso | [My blog post](https://dev.to/cynthia_f/osd-600-lab-1-4128) | [Repo I reviewed](https://github.com/OleksandraKordonets/Repository-Context-Packager) | [My Repo URL](https://github.com/CynthiaFotso/Repository-Context-Packager) | Oleksandra Kordonets |
