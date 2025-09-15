@@ -8,7 +8,7 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 
 1. [[Week 1|week-01]] - Course Intro
 2. [[Week 2|week-02]] - Open Source Licensing, Intro to Git
-3. Week 3 - Git Branching, Cloning, Forking, Pull Requests
+3. [[Week 3|week-03]] - Git Branching, Cloning, Forking, Pull Requests
 4. Week 4 - Git Merge and Branch Workflows
 5. Week 5 - Git Remotes, Fetch and Pull
 6. Week 6 - Git Rebase
@@ -20,10 +20,6 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 12. Week 12 - Git Bisect
 13. Week 14 - Code Review
 14. Week 14 - Course Conclusion
-
-## Labs
-
-Labs begin in Week 2.
 
 ## Releases
 
