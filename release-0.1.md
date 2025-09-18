@@ -250,3 +250,4 @@ When you have completed all the requirements above, please add your details to t
 | Abdulgafar Tajudeen | [Blog](https://dev.to/tajudeen_abdulgafar_e0363/scratching-my-own-itch-building-a-tool-to-stop-copy-pasting-code-to-chatgpt-4ki0) | [GitHub](https://github.com/Abdulgafar4/repo-context-packager) | TypeScript |
 | Aubrey Du | [Blog](https://dev.to/aubreyddd/experience-in-building-a-cli-tool-1b18) | [Repository-Context-Packager](https://github.com/AubreyDDD/Repository-Context-Packager) | JavaScript |
 | Cynthia Fotso | [Blog](https://dev.to/cynthia_f/my-experience-in-building-the-cli-tool-4mnf) | [GitHub Repo](https://github.com/CynthiaFotso/Repository-Context-Packager) | JavaScript
+| Wen-Hao Yang |[Blog](https://dev.to/whyang9701/repo-dump-cli-tool-5e08) | [Repopal](https://github.com/whyang9701/repopal) |TypeScript
