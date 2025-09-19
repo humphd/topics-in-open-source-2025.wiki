@@ -257,4 +257,4 @@ When you have completed all the requirements above, please add your details to t
 | Oleksandra Kordonets | [Blog](https://dev.to/oleksandrakordonets/the-repo-packager-my-osd600-cli-that-helps-me-learn-faster-213i) | [Repo](https://github.com/OleksandraKordonets/Repository-Context-Packager) | C++ |
 | Steven Hur | [Blog (TODO)]| [Repository](https://github.com/Jongwan93/Repo_Code_packager.git) | Python |
 | Hitesh Sachdeva | [Blog](https://dev.to/hsachdeva9/building-share-my-repo-my-journey-contributing-to-open-source-c6d)| [share-my-repo](https://github.com/hsachdeva9/share-my-repo) | Python |
-| Kyle Homen | [Blog(https://dev.to/kphero/my-experience-in-building-the-context-repository-packager-tool-4l5b)] | [repository-context-packager(https://github.com/kphero/repository-context-packager/)] | Python | 
+| Kyle Homen | [Blog](https://dev.to/kphero/my-experience-in-building-the-context-repository-packager-tool-4l5b) | [repository-context-packager](https://github.com/kphero/repository-context-packager/) | Python | 
