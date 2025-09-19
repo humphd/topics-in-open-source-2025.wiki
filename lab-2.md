@@ -199,3 +199,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)            | Your PR (URL) | PR(s) to Your Repo, if any (URL) |
 |---------------|----------------------------|---------------|----------------------------------|
+| David Rivera | TODO | [repo-context-package](https://github.com/Abdulgafar4/repo-context-packager/pull/10) | 
