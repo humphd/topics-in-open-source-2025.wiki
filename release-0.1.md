@@ -251,3 +251,4 @@ When you have completed all the requirements above, please add your details to t
 | Aubrey Du | [Blog](https://dev.to/aubreyddd/experience-in-building-a-cli-tool-1b18) | [Repository-Context-Packager](https://github.com/AubreyDDD/Repository-Context-Packager) | JavaScript |
 | Cynthia Fotso | [Blog](https://dev.to/cynthia_f/my-experience-in-building-the-cli-tool-4mnf) | [GitHub Repo](https://github.com/CynthiaFotso/Repository-Context-Packager) | JavaScript
 | Wen-Hao Yang |[Blog](https://dev.to/whyang9701/repo-dump-cli-tool-5e08) | [Repopal](https://github.com/whyang9701/repopal) |TypeScript
+| Sheng-Lin Yang | [Blog](https://dev.to/slyang08/my-experience-with-cli-tool-1874) | [Repo-snapshot](https://github.com/slyang08/repo-snapshot) | TypeScript |
