@@ -200,4 +200,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)            | Your PR (URL) | PR(s) to Your Repo, if any (URL) |
 |---------------|----------------------------|---------------|----------------------------------|
 | David Rivera | TODO | [repo-context-package](https://github.com/Abdulgafar4/repo-context-packager/pull/10) | 
-| Karthika Krishnan | [Blog](https://dev.to/kkrishnan10/lab-2-43hi) | [PR Link](https://github.com/Jongwan93/Repo_Code_packager/pull/4) | N/A                              |
+| Karthika Krishnan | [Blog Post](https://dev.to/kkrishnan10/lab-2-43hi) | [PR](https://github.com/Jongwan93/Repo_Code_packager/pull/4) | N/A                              |
