@@ -254,3 +254,4 @@ When you have completed all the requirements above, please add your details to t
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/my-experience-with-cli-tool-1874) | [Repo-snapshot](https://github.com/slyang08/repo-snapshot) | TypeScript |
 | Elshad Humbatli | [Blog](https://dev.to/elsad_humbetli_0971c995ce/building-a-cli-tool-that-made-my-life-easier-a29) | [GitHub Repo](https://github.com/ElshadHu/RepositoryContextPackager) | C++ |
 | David Rivera | [Blog (TODO)]| [Repo](https://github.com/RiverDave/rust-cli-tool) | Rust |
+| Oleksandra Kordonets | [Blog (TODO)]| [Repo](https://github.com/OleksandraKordonets/Repository-Context-Packagerl) | C++|
