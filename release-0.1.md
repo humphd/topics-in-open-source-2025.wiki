@@ -256,3 +256,4 @@ When you have completed all the requirements above, please add your details to t
 | David Rivera | [Blog (TODO)]| [Repo](https://github.com/RiverDave/rust-cli-tool) | Rust |
 | Oleksandra Kordonets | [Blog (TODO)]| [Repo](https://github.com/OleksandraKordonets/Repository-Context-Packagerl) | C++ |
 | Steven Hur | [Blog (TODO)]| [Repository](https://github.com/Jongwan93/Repo_Code_packager.git) | Python |
+| Hitesh Sachdeva | [Blog](https://dev.to/hsachdeva9/building-share-my-repo-my-journey-contributing-to-open-source-c6d)| [share-my-repo](https://github.com/hsachdeva9/share-my-repo) | Python |
