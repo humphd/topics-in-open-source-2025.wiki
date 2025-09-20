@@ -214,4 +214,4 @@ When you have completed all the requirements above, please add your details to t
 | Cynthia Fotso | TODO | [repo-contextr](https://github.com/dharamghevariya/repo-contextr/pull/2) | tbd |
 | Abdulgafar Tajudeen | [Blog](https://dev.to/tajudeen_abdulgafar_e0363/repository-context-packager-v001-release-emp) | [ContextWeaver](https://github.com/kkrishnan10/ContextWeaver/pull/2) | [Repo-Context-Packager](https://github.com/Abdulgafar4/repo-context-packager/pull/10) |
 | Elshad Humbatli | [Blog](https://dev.to/elsad_humbetli_0971c995ce/first-pull-request-4l1) | [PR](https://github.com/OleksandraKordonets/Repository-Context-Packager/pull/10) | [To-my-Repo](https://github.com/ElshadHu/RepositoryContextPackager/pull/6)
-| Dharam Ghevariya | [TBD] | [PR](https://github.com/CynthiaFotso/Repository-Context-Packager/pull/12) | (PR-to-my-repo)[https://github.com/dharamghevariya/repo-contextr/pull/2]
+| Dharam Ghevariya | [TBD] | [PR](https://github.com/CynthiaFotso/Repository-Context-Packager/pull/12) | [PR-to-my-repo](https://github.com/dharamghevariya/repo-contextr/pull/2)
