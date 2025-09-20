@@ -262,3 +262,4 @@ When you have completed all the requirements above, please add your details to t
 | Abhinav | [Blog](https://dev.to/abhinavintech/from-0-to-01-4ki6) | [Repo-Contextor](https://github.com/Abhinavintech/Repo-Contextor.git) | Python |
 | Baihua Chen | [Blog](https://www.parkerchenca.com/en/article/272f0ccf-d7f8-8047-befa-f1688cd01bcf) | [repo2context](https://github.com/BHChen24/repo2context) | Go |
 | Hok Kan Cheung | [Blog](https://dev.to/denisc96/completion-of-release-01-of-my-first-open-source-project-36c1) | [Repo-Context-Packager](https://github.com/DenisC96/Repo-Context-Packager) | Python |
+| Dharam Ghevariya | [Blog](https://dev.to/dharam_ghevariya_0d946c37/introducing-repo-contextr-v01-27aj) | [Contextr](https://github.com/dharamghevariya/repo-contextr) | Python |
