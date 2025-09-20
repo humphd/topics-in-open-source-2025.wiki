@@ -253,7 +253,7 @@ When you have completed all the requirements above, please add your details to t
 | Wen-Hao Yang |[Blog](https://dev.to/whyang9701/repo-dump-cli-tool-5e08) | [Repopal](https://github.com/whyang9701/repopal) |TypeScript
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/my-experience-with-cli-tool-1874) | [Repo-snapshot](https://github.com/slyang08/repo-snapshot) | TypeScript |
 | Elshad Humbatli | [Blog](https://dev.to/elsad_humbetli_0971c995ce/building-a-cli-tool-that-made-my-life-easier-a29) | [GitHub Repo](https://github.com/ElshadHu/RepositoryContextPackager) | C++ |
-| David Rivera | [Blog (TODO)]| [Repo](https://github.com/RiverDave/rust-cli-tool) | Rust |
+| David Rivera | [Blog](https://dev.to/david_rivera_8d845b35931e/why-i-chose-rust-for-my-osd600-project-and-what-i-learned-5gh1)| [Repo](https://github.com/RiverDave/rust-cli-tool) | Rust |
 | Oleksandra Kordonets | [Blog](https://dev.to/oleksandrakordonets/the-repo-packager-my-osd600-cli-that-helps-me-learn-faster-213i) | [Repo](https://github.com/OleksandraKordonets/Repository-Context-Packager) | C++ |
 | Steven Hur | [Blog](https://dev.to/jongwan93/building-my-own-cli-tool-a-better-way-to-share-code-with-llms-1708)| [Repository](https://github.com/Jongwan93/Repo_Code_packager.git) | Python |
 | Hitesh Sachdeva | [Blog](https://dev.to/hsachdeva9/building-share-my-repo-my-journey-contributing-to-open-source-c6d)| [share-my-repo](https://github.com/hsachdeva9/share-my-repo) | Python |
