@@ -259,4 +259,5 @@ When you have completed all the requirements above, please add your details to t
 | Hitesh Sachdeva | [Blog](https://dev.to/hsachdeva9/building-share-my-repo-my-journey-contributing-to-open-source-c6d)| [share-my-repo](https://github.com/hsachdeva9/share-my-repo) | Python |
 | Kyle Homen | [Blog](https://dev.to/kphero/my-experience-in-building-the-context-repository-packager-tool-4l5b) | [repository-context-packager](https://github.com/kphero/repository-context-packager/) | Python | 
 | Karthika Krishnan | [Blog](https://dev.to/kkrishnan10/release-01-2eo0) | [ContextWeaver](https://github.com/kkrishnan10/ContextWeaver/tree/main) | Python | 
-| Abhinav | [Stay Tuned] | [Repo-Contextor](https://github.com/Abhinavintech/Repo-Contextor.git) | Python
+| Abhinav | [Stay Tuned] | [Repo-Contextor](https://github.com/Abhinavintech/Repo-Contextor.git) | Python |
+| Baihua Chen | [Blog](https://www.parkerchenca.com/en/article/272f0ccf-d7f8-8047-befa-f1688cd01bcf) | [repo2context](https://github.com/BHChen24/repo2context) | Go |
