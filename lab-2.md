@@ -199,7 +199,7 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)            | Your PR (URL) | PR(s) to Your Repo, if any (URL) |
 |---------------|----------------------------|---------------|----------------------------------|
-| David Rivera | TODO | [repo-context-package](https://github.com/Abdulgafar4/repo-context-packager/pull/10) | 
+| David Rivera | TODO | [repo-context-package](https://github.com/Abdulgafar4/repo-context-packager/pull/10) | [PR](https://github.com/RiverDave/rust-cli-tool/pull/28) 
 | Karthika Krishnan | [Blog Post](https://dev.to/kkrishnan10/lab-2-43hi) | [PR](https://github.com/Jongwan93/Repo_Code_packager/pull/4) | N/A |                       
 | Kyle Homen | [Blog](https://dev.to/kphero/osd600-lab-2-544l) | [Repo-Context-Packager](https://github.com/DenisC96/Repo-Context-Packager/pull/12) | tbd |
 | Abhinav | Stay Tuned | [Share-my-repo](https://github.com/hsachdeva9/share-my-repo/pull/5) | [Repo-Contextor](https://github.com/Abhinavintech/Repo-Contextor/pull/3) |
