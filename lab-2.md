@@ -206,4 +206,5 @@ When you have completed all the requirements above, please add your details to t
 | Baihua Chen | [Blog](https://www.parkerchenca.com/en/article/272f0ccf-d7f8-804a-98a4-c19be1e18de3) | [rust-cli-tool](https://github.com/RiverDave/rust-cli-tool/pull/28) | N/A |
 | Steven Hur | [Blog](https://dev.to/jongwan93/my-first-pull-request-a-deep-dive-into-open-source-contribution-3n2c) | [Repo-Context-Packager](https://github.com/DenisC96/Repo-Context-Packager/pull/11) | [Repo-Code-Packager](https://github.com/Jongwan93/Repo_Code_packager/pull/6)  |
 | Oleksandra Kordonets | TODO | [repo-context-package](https://github.com/ElshadHu/RepositoryContextPackager/pull/6) | N/A |
+| Wen-Hao Yang | [Blog](https://dev.to/whyang9701/how-to-contribute-a-feature-to-someone-elses-repository-2lo) | [Repository-Context-Packager](https://github.com/AubreyDDD/Repository-Context-Packager/pull/6) | [repopal](https://github.com/whyang9701/repopal/pull/8)
 
