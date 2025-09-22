@@ -9,7 +9,7 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 1. [[Week 1|week-01]] - Course Intro
 2. [[Week 2|week-02]] - Open Source Licensing, Intro to Git
 3. [[Week 3|week-03]] - Git Branching, Cloning, Forking, Pull Requests
-4. Week 4 - Git Merge and Branch Workflows
+4. [[Week 4|week-04]] - Git Merge and Branch Workflows
 5. Week 5 - Git Remotes, Fetch and Pull
 6. Week 6 - Git Rebase
 7. Week 7 - Strategies for Reading Large Source Code
@@ -24,6 +24,7 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 ## Releases
 
 1. [[Release 0.1|release-0.1]]
+2. [[Release 0.2|release-0.2]]
 
 ## People
 
