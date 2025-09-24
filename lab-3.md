@@ -195,3 +195,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Issues URLs | Merge Commit URLs |
 |---------------|-------------------------|---------------|-------------------------------|
+| Aubrey Du | [Blog Post](https://dev.to/aubreyddd/experience-in-working-with-parallel-branches-29e2) | [issue#7](https://github.com/AubreyDDD/Repository-Context-Packager/issues/7) & [issue#8](https://github.com/AubreyDDD/Repository-Context-Packager/issues/8) | [Fast-forward](https://github.com/AubreyDDD/Repository-Context-Packager/commit/fa874c8741401c025426be35a1daf5dd871a2306) & [Conflict-merge](https://github.com/AubreyDDD/Repository-Context-Packager/commit/2a927ed00ebb9238ff39d4c90727bf5751d17095)
