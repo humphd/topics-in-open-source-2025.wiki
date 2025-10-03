@@ -151,7 +151,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ---
 
-#### [OleksandraKordonets](https://github.com/[OleksandraKordonets](https://github.com/OleksandraKordonets) - Oleksandra Kordonets
+#### [OleksandraKordonets](https://github.com/OleksandraKordonets) - Oleksandra Kordonets
 
 ##### Issues
 
