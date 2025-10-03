@@ -187,12 +187,13 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/example4/issues/4
 
 ##### Pull Requests
+**Issue #1:**
+  - https://github.com/llvm/llvm-project/pull/161028
+  - https://github.com/llvm/llvm-project/pull/161212
 
-Issue #1:
-- https://github.com/llvm/llvm-project/pull/161028
-- https://github.com/llvm/llvm-project/pull/161212
-Issue #2:
-- https://github.com/iree-org/iree/pull/22112
+
+**Issue #2:**
+  - https://github.com/iree-org/iree/pull/22112
 
 
 ##### Blog Posts
