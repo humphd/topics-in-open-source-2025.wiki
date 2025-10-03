@@ -176,3 +176,29 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://student.blog.com/hacktoberfest-recap
 
 ---
+
+#### [RiverDave](https://github.com/RiverDave) - David Rivera
+
+##### Issues
+
+- https://github.com/llvm/llvm-project/issues/160386
+- https://github.com/iree-org/iree/issues/22047
+- https://github.com/example3/issues/3
+- https://github.com/example4/issues/4
+
+##### Pull Requests
+
+Issue #1:
+- https://github.com/llvm/llvm-project/pull/161028
+- https://github.com/llvm/llvm-project/pull/161212
+Issue #2:
+- https://github.com/iree-org/iree/pull/22112
+
+
+##### Blog Posts
+
+- https://student.blog.com/hacktoberfest-week-one
+- https://student.blog.com/hacktoberfest-week-two
+- https://student.blog.com/hacktoberfest-week-three
+- https://student.blog.com/hacktoberfest-week-four
+- https://student.blog.com/hacktoberfest-recap
