@@ -220,7 +220,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-- https://student.blog.com/hacktoberfest-week-one
+- https://dev.to/elsad_humbetli_0971c995ce/how-i-made-my-first-successful-hacktoberfest-pull-request-50a2
 - https://student.blog.com/hacktoberfest-week-two
 - https://student.blog.com/hacktoberfest-week-three
 - https://student.blog.com/hacktoberfest-week-four
