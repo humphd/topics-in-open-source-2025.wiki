@@ -201,3 +201,29 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://student.blog.com/hacktoberfest-week-three
 - https://student.blog.com/hacktoberfest-week-four
 - https://student.blog.com/hacktoberfest-recap
+
+#### [ElshadHu](https://github.com/ElshadHu) - Elshad Humbatli
+
+##### Issues
+
+- https://github.com/physicshub/physicshub.github.io/issues/16
+- https://github.com/example2/issues/2
+- https://github.com/example3/issues/3
+- https://github.com/example4/issues/4
+
+##### Pull Requests
+
+- https://github.com/physicshub/physicshub.github.io/pull/28
+- https://github.com/example2/pull/2
+- https://github.com/example3/pull/3
+- https://github.com/example4/pull/4
+
+##### Blog Posts
+
+- https://student.blog.com/hacktoberfest-week-one
+- https://student.blog.com/hacktoberfest-week-two
+- https://student.blog.com/hacktoberfest-week-three
+- https://student.blog.com/hacktoberfest-week-four
+- https://student.blog.com/hacktoberfest-recap
+
+---
