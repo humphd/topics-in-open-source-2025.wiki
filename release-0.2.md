@@ -181,18 +181,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
-- https://github.com/llvm/llvm-project/issues/160386
-- https://github.com/iree-org/iree/issues/22047
-- https://github.com/example3/issues/3
-- https://github.com/example4/issues/4
+1. https://github.com/llvm/llvm-project/issues/160386
+2. https://github.com/iree-org/iree/issues/22047
 
 ##### Pull Requests
-**Issue #1:**
+**Issue 1:**
   - https://github.com/llvm/llvm-project/pull/161028
   - https://github.com/llvm/llvm-project/pull/161212
 
 
-**Issue #2:**
+**Issue 2:**
   - https://github.com/iree-org/iree/pull/22112
 
 
