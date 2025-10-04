@@ -202,6 +202,8 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://student.blog.com/hacktoberfest-week-four
 - https://student.blog.com/hacktoberfest-recap
 
+---
+
 #### [ElshadHu](https://github.com/ElshadHu) - Elshad Humbatli
 
 ##### Issues
@@ -225,5 +227,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://student.blog.com/hacktoberfest-week-three
 - https://student.blog.com/hacktoberfest-week-four
 - https://student.blog.com/hacktoberfest-recap
+
+---
+
+#### [BHChen24](https://github.com/BHChen24) - Baihua Chen
+
+##### Issues
+
+- https://github.com/TemaDeveloper/library_proj/issues/17
+
+##### Pull Requests
+
+- WIP
+
+##### Blog Posts
+
+- https://www.parkerchenca.com/en/article/280f0ccf-d7f8-80ce-aab1-d3d8ecf1e0a3
 
 ---
