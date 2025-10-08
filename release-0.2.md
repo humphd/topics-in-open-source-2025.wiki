@@ -261,5 +261,6 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 - https://dev.to/jongwan93/my-first-pull-request-for-open-source-project-3jp4
+- https://dev.to/jongwan93/my-second-pr-how-i-bounced-back-and-contributed-to-scikit-learn-3a51
 
 ---
