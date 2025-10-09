@@ -191,7 +191,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 
 **Issue 2:**
-  - https://github.com/iree-org/iree/pull/22112
+  - https://github.com/iree-org/iree/pull/22236
 
 
 ##### Blog Posts
