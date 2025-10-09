@@ -281,3 +281,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/aubreyddd/my-first-hacktoberfest-contribution-experience-3jn4
 
 ---
+
+#### [kphero](https://github.com/kphero) - Kyle Homen
+
+##### Issues
+
+- https://github.com/hiero-ledger/hiero-sdk-python/issues/363
+
+##### Pull Requests
+
+- https://github.com/hiero-ledger/hiero-sdk-python/pull/411
+
+##### Blog Posts
+
+- tbd
+
+---
