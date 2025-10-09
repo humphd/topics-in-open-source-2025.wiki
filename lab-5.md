@@ -430,3 +430,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Single commit on `main` for merged refactoring work |
 |---------------|-------------------------|-------------------------------------------------------|
 | Aubrey Du | [Blog](https://dev.to/aubreyddd/refactoring-and-git-rebase-practice-p0g) | [Commit-Url](https://github.com/AubreyDDD/Repository-Context-Packager/commit/d295372bb965f784d8e54be7dca89912f11bfa70) |
+| Steven Hur | [Blog](https://dev.to/jongwan93/refactoring-my-own-code-a-tale-of-code-crumbles-4m4e) | [Commit-Url](https://github.com/Jongwan93/Repo_Code_packager/commit/c2f5d80d7b0be41e8a9a7983e2e438f9b83ca024) |
