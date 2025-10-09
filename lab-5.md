@@ -429,3 +429,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Single commit on `main` for merged refactoring work |
 |---------------|-------------------------|-------------------------------------------------------|
+| Aubrey Du | [Blog](https://dev.to/aubreyddd/refactoring-and-git-rebase-practice-p0g) | [Commit-Url](https://github.com/AubreyDDD/Repository-Context-Packager/commit/d295372bb965f784d8e54be7dca89912f11bfa70) |
