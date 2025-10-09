@@ -265,3 +265,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/jongwan93/my-second-pr-how-i-bounced-back-and-contributed-to-scikit-learn-3a51
 
 ---
+
+#### [AubreyDDD](https://github.com/AubreyDDD) - Aubrey Du
+
+##### Issues
+
+- https://github.com/flowglad/flowglad/issues/539
+
+##### Pull Requests
+
+- https://github.com/flowglad/flowglad/pull/549
+
+##### Blog Posts
+
+- https://dev.to/aubreyddd/my-first-hacktoberfest-contribution-experience-3jn4
+
+---
