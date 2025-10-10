@@ -294,6 +294,6 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-- tbd
+- https://dev.to/kphero/hacktoberfest-week-1-53mh
 
 ---
