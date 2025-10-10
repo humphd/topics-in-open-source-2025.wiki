@@ -321,7 +321,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
  #### Issues
 
-- https://github.com/tylerapear/NESY-Engine/issues/61#event-20167416442
+- https://github.com/tylerapear/NESY-Engine/issues/61
 
  #### Pull Requests
 
@@ -329,5 +329,5 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ####  Blog Posts
 
-- [TBD]()
+- https://dev.to/hsachdeva9/my-first-pr-into-the-hactoberfest-3da3
 ---
