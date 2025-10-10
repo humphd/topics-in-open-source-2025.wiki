@@ -297,3 +297,23 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/kphero/hacktoberfest-week-1-53mh
 
 ---
+
+#### [dharamghevariya](https://github.com/dharamghevariya) - Dharam Ghevariya
+
+##### Issues
+
+- https://github.com/cloudinary-community/cloudinary-util/issues/237
+- https://github.com/cloudinary-community/cloudinary-util/issues/233
+- https://github.com/cloudinary-community/cloudinary-util/issues/232
+
+##### Pull Requests
+
+- https://github.com/cloudinary-community/cloudinary-util/pull/238
+- https://github.com/cloudinary-community/cloudinary-util/pull/240
+- https://github.com/cloudinary-community/cloudinary-util/pull/241
+
+##### Blog Posts
+
+- [TBD]()
+
+---
