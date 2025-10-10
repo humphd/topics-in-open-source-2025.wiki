@@ -238,11 +238,11 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Pull Requests
 
-- WIP
+- https://github.com/TemaDeveloper/library_proj/pull/18
 
 ##### Blog Posts
 
-- https://www.parkerchenca.com/en/article/280f0ccf-d7f8-80ce-aab1-d3d8ecf1e0a3
+- https://www.parkerchenca.com/en/article/280f0ccf-d7f8-80ce-aab1-d3d8ecf1e0a3 (Updated)
 
 ---
 
