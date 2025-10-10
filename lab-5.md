@@ -432,3 +432,4 @@ When you have completed all the requirements above, please add your details to t
 | Aubrey Du | [Blog](https://dev.to/aubreyddd/refactoring-and-git-rebase-practice-p0g) | [Commit-Url](https://github.com/AubreyDDD/Repository-Context-Packager/commit/d295372bb965f784d8e54be7dca89912f11bfa70) |
 | Steven Hur | [Blog](https://dev.to/jongwan93/refactoring-my-own-code-a-tale-of-code-crumbles-4m4e) | [Commit-Url](https://github.com/Jongwan93/Repo_Code_packager/commit/c2f5d80d7b0be41e8a9a7983e2e438f9b83ca024) |
 | Oleksandra Kordonets | [Blog](https://dev.to/oleksandrakordonets/refactoring-my-code-and-rewriting-git-history-d2e) | [Commit-Url](https://github.com/OleksandraKordonets/Repository-Context-Packager/commit/5f7cb30cfcea45f2c0273caafcde2b824ef28a47) |
+| Hitesh Sachdeva | [Blog](https://dev.to/hsachdeva9/my-journey-refactoring-code-and-rebase-with-git-3hek) | [Commit-Url](https://github.com/hsachdeva9/share-my-repo/commit/b981b7940dec97cf2e34e5c8fcb9edd31f07329e) |
