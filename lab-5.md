@@ -436,3 +436,4 @@ When you have completed all the requirements above, please add your details to t
 | Baihua Chen | [Blog](https://www.parkerchenca.com/en/article/284f0ccf-d7f8-803d-a519-c60da7f45fbd) | [Commit-Url](https://github.com/BHChen24/repo2context/commit/f3cdfb06608dc5034487702cc957f1feae91ab0f) |
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/refactoring-with-git-rebase-e94) | [Commit-Url](https://github.com/slyang08/repo-snapshot/commit/3406a98fc9e38014ec05c6d41065356f1d80135e) |
 | Wen-Hao Yang | [Blog(WIP)]() | [Commit-Url](https://github.com/whyang9701/repopal/commit/03395428a8aeee02b076074bbdb460a4cfa3e3fb) |
+| David Rivera | [Blog(WIP)]() | [Commit-Url](https://github.com/RiverDave/rust-cli-tool/commit/b52b516f5b149d6ea7e71a16d57eeb35678af58d) |
