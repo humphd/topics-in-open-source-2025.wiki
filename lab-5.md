@@ -434,5 +434,5 @@ When you have completed all the requirements above, please add your details to t
 | Oleksandra Kordonets | [Blog](https://dev.to/oleksandrakordonets/refactoring-my-code-and-rewriting-git-history-d2e) | [Commit-Url](https://github.com/OleksandraKordonets/Repository-Context-Packager/commit/5f7cb30cfcea45f2c0273caafcde2b824ef28a47) |
 | Hitesh Sachdeva | [Blog](https://dev.to/hsachdeva9/my-journey-refactoring-code-and-rebase-with-git-3hek) | [Commit-Url](https://github.com/hsachdeva9/share-my-repo/commit/b981b7940dec97cf2e34e5c8fcb9edd31f07329e) |
 | Baihua Chen | [Blog](https://www.parkerchenca.com/en/article/284f0ccf-d7f8-803d-a519-c60da7f45fbd) | [Commit-Url](https://github.com/BHChen24/repo2context/commit/f3cdfb06608dc5034487702cc957f1feae91ab0f) |
-| Sheng-Lin Yang | [Blog(WIP)]() | [Commit-Url](https://github.com/slyang08/repo-snapshot/commit/3406a98fc9e38014ec05c6d41065356f1d80135e) |
-| Wen-Hao Yang | [Blog](https://dev.to/slyang08/refactoring-with-git-rebase-e94) | [Commit-Url](https://github.com/whyang9701/repopal/commit/03395428a8aeee02b076074bbdb460a4cfa3e3fb) |
+| Sheng-Lin Yang | [Blog](https://dev.to/slyang08/refactoring-with-git-rebase-e94) | [Commit-Url](https://github.com/slyang08/repo-snapshot/commit/3406a98fc9e38014ec05c6d41065356f1d80135e) |
+| Wen-Hao Yang | [Blog(WIP)]() | [Commit-Url](https://github.com/whyang9701/repopal/commit/03395428a8aeee02b076074bbdb460a4cfa3e3fb) |
