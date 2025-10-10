@@ -242,7 +242,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-- https://www.parkerchenca.com/en/article/280f0ccf-d7f8-80ce-aab1-d3d8ecf1e0a3 (Updated)
+- https://dev.to/bhchen24/osd600-release-02-week-1-updated-3p28 (Updated)
 
 ---
 
