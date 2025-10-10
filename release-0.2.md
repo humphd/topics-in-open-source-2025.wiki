@@ -317,3 +317,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - [TBD]()
 
 ---
+#### [hsachdeva9](https://github.com/hsachdeva9) - Hitesh Sachdeva
+
+ #### Issues
+
+- https://github.com/tylerapear/NESY-Engine/issues/61#event-20167416442
+
+ #### Pull Requests
+
+- https://github.com/tylerapear/NESY-Engine/pull/68
+
+####  Blog Posts
+
+- [TBD]()
+---
