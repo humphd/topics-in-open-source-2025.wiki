@@ -438,3 +438,4 @@ When you have completed all the requirements above, please add your details to t
 | Wen-Hao Yang | [Blog(WIP)]() | [Commit-Url](https://github.com/whyang9701/repopal/commit/03395428a8aeee02b076074bbdb460a4cfa3e3fb) |
 | David Rivera | [Blog(WIP)]() | [Commit-Url](https://github.com/RiverDave/rust-cli-tool/commit/b52b516f5b149d6ea7e71a16d57eeb35678af58d) |
 | Dharam Ghevariya | [Blog](https://dev.to/dharam_ghevariya_0d946c37/rewriting-the-codebase-repo-contextrs-week-6-refactor-journey-mce) | [Commit-Url](https://github.com/dharamghevariya/repo-contextr/commit/1f9aff686186edb9ce3ae61baa481d6e4bd37b9d) |
+| Karthika Krishnan | [Blog](https://dev.to/kkrishnan10/refactoring-contextweaver-01-for-better-structure-and-maintainability-1edf) | [Commit-Url](https://github.com/kkrishnan10/ContextWeaver/commit/bb8fb85af47ef562d7db852f16fedadefb99bb9c) |
