@@ -437,3 +437,4 @@ When you have completed all the requirements above, please add your details to t
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/refactoring-with-git-rebase-e94) | [Commit-Url](https://github.com/slyang08/repo-snapshot/commit/3406a98fc9e38014ec05c6d41065356f1d80135e) |
 | Wen-Hao Yang | [Blog(WIP)]() | [Commit-Url](https://github.com/whyang9701/repopal/commit/03395428a8aeee02b076074bbdb460a4cfa3e3fb) |
 | David Rivera | [Blog(WIP)]() | [Commit-Url](https://github.com/RiverDave/rust-cli-tool/commit/b52b516f5b149d6ea7e71a16d57eeb35678af58d) |
+| Dharam Ghevariya | [Blog](https://dev.to/dharam_ghevariya_0d946c37/rewriting-the-codebase-repo-contextrs-week-6-refactor-journey-mce) | [Commit-Url](https://github.com/dharamghevariya/repo-contextr/commit/1f9aff686186edb9ce3ae61baa481d6e4bd37b9d) |
