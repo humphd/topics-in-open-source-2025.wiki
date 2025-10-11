@@ -327,3 +327,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://dev.to/hsachdeva9/my-first-pr-into-the-hactoberfest-3da3
 ---
+
+#### [DenisC96](https://github.com/DenisC96) - Hok Kan Cheung
+
+##### Issues
+
+- https://github.com/amitmerchant1990/notepad/issues/57
+
+##### Pull Requests
+
+- https://github.com/amitmerchant1990/notepad/pull/58
+
+##### Blog Posts
+
+- https://dev.to/denisc96/hacktoberfest-the-first-pull-request-4ek7
+
+---
