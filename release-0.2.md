@@ -209,24 +209,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/physicshub/physicshub.github.io/issues/16
-- https://github.com/example2/issues/2
-- https://github.com/example3/issues/3
-- https://github.com/example4/issues/4
+- https://github.com/vahidvdn/realworld-design-patterns/issues/20
+
 
 ##### Pull Requests
 
 - https://github.com/physicshub/physicshub.github.io/pull/28
-- https://github.com/example2/pull/2
-- https://github.com/example3/pull/3
-- https://github.com/example4/pull/4
+- https://github.com/vahidvdn/realworld-design-patterns/pull/40
+
 
 ##### Blog Posts
 
 - https://dev.to/elsad_humbetli_0971c995ce/how-i-made-my-first-successful-hacktoberfest-pull-request-50a2
-- https://student.blog.com/hacktoberfest-week-two
-- https://student.blog.com/hacktoberfest-week-three
-- https://student.blog.com/hacktoberfest-week-four
-- https://student.blog.com/hacktoberfest-recap
+- [TODO]()
+
 
 ---
 
