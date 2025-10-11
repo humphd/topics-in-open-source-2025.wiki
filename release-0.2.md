@@ -310,7 +310,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-- [TBD]()
+- https://dev.to/dharam_ghevariya_0d946c37/first-week-of-hacktoberfest-7of
 
 ---
 #### [hsachdeva9](https://github.com/hsachdeva9) - Hitesh Sachdeva
