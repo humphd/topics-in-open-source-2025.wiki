@@ -443,3 +443,4 @@ When you have completed all the requirements above, please add your details to t
 | Abhinav | [BLOG](https://dev.to/abhinavintech/refactoring-a-way-to-write-better-code-45fg) | [Commit URL](https://github.com/Abhinavintech/Repo-Contextor/commit/3050094dc69d1debf8ccbab3fcbd0150581d9516) |
 | Cynthia Fotso | [Blog](https://dev.to/cynthia_f/refactoring-my-repository-context-packager-code-1255) | [Commit-Url](https://github.com/CynthiaFotso/Repository-Context-Packager/commit/e880760a3039d481fc88a041370b8c17fc45bf83) | 
 | Kyle Homen | [Blog](https://dev.to/kphero/osd600-lab-5-1n4m) | [Commit-Url](https://github.com/kphero/repository-context-packager/commit/642f7f3cfbd57c90abffe016539947c612f61243) |
+| Hok Kan Cheung | [Blog](https://dev.to/denisc96/refactoring-codes-for-maintainability-4gj7) | [Commit-Url](https://github.com/DenisC96/Repo-Context-Packager/commit/29ef344b2ca440946bcb0f445ae78686ffb5704d) |
