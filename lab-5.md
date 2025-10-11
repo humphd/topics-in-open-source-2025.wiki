@@ -439,7 +439,7 @@ When you have completed all the requirements above, please add your details to t
 | David Rivera | [Blog(WIP)]() | [Commit-Url](https://github.com/RiverDave/rust-cli-tool/commit/b52b516f5b149d6ea7e71a16d57eeb35678af58d) |
 | Dharam Ghevariya | [Blog](https://dev.to/dharam_ghevariya_0d946c37/rewriting-the-codebase-repo-contextrs-week-6-refactor-journey-mce) | [Commit-Url](https://github.com/dharamghevariya/repo-contextr/commit/1f9aff686186edb9ce3ae61baa481d6e4bd37b9d) |
 | Karthika Krishnan | [Blog](https://dev.to/kkrishnan10/refactoring-contextweaver-01-for-better-structure-and-maintainability-1edf) | [Commit-Url](https://github.com/kkrishnan10/ContextWeaver/commit/bb8fb85af47ef562d7db852f16fedadefb99bb9c) |
-| Elshad Humbatli | [TODO] | [Commit-Url](https://github.com/ElshadHu/RepositoryContextPackager/commit/a57cb7279fd1e655dc7dbbf22e04fd80546becb1) |
+| Elshad Humbatli | [Blog](https://dev.to/elsad_humbetli_0971c995ce/refactoring-code-git-rebase-2kpm) | [Commit-Url](https://github.com/ElshadHu/RepositoryContextPackager/commit/a57cb7279fd1e655dc7dbbf22e04fd80546becb1) |
 | Abhinav | TODO | [Commit URL](https://github.com/Abhinavintech/Repo-Contextor/commit/3050094dc69d1debf8ccbab3fcbd0150581d9516) |
 | Cynthia Fotso | [Blog](url) | [Commit-Url](https://github.com/CynthiaFotso/Repository-Context-Packager/commit/e880760a3039d481fc88a041370b8c17fc45bf83) | 
 | Kyle Homen | [Blog](url) | [Commit-Url](https://github.com/kphero/repository-context-packager/commit/642f7f3cfbd57c90abffe016539947c612f61243) |
