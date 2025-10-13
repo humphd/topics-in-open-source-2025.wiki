@@ -356,4 +356,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ####  Blog Posts
 
 - https://dev.to/kkrishnan10/week-1-my-first-open-source-contribution-hacktoberfest-2025-28pk
+
+---
+
+#### [slyang08](https://github.com/slyang08) - Sheng-Lin Yang
+
+##### Issues
+
+- https://github.com/arya2004/gobanter/issues/6
+
+##### Pull Requests
+
+- https://github.com/arya2004/gobanter/pull/25
+
+##### Blog Posts
+
+- 
+
 ---
