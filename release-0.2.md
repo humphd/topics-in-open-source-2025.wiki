@@ -343,3 +343,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/denisc96/hacktoberfest-the-first-pull-request-4ek7
 
 ---
+#### [kkrishnan10](https://github.com/kkrishnan10) - Karthika Krishnan
+
+ #### Issues
+
+- https://github.com/pwndbg/pwndbg/issues/3243
+
+ #### Pull Requests
+
+- https://github.com/pwndbg/pwndbg/pull/3351
+
+####  Blog Posts
+
+- https://dev.to/kkrishnan10/week-1-my-first-open-source-contribution-hacktoberfest-2025-28pk
+---
