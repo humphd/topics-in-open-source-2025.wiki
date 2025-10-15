@@ -210,12 +210,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/physicshub/physicshub.github.io/issues/16
 - https://github.com/vahidvdn/realworld-design-patterns/issues/20
+- https://github.com/OpsiMate/OpsiMate/issues/410
 
 
 ##### Pull Requests
 
 - https://github.com/physicshub/physicshub.github.io/pull/28
 - https://github.com/vahidvdn/realworld-design-patterns/pull/40
+- https://github.com/OpsiMate/OpsiMate/pull/417
 
 
 ##### Blog Posts
