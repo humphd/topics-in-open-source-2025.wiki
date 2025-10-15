@@ -347,15 +347,15 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
  #### Issues
 
-- https://github.com/pwndbg/pwndbg/issues/3243
+- https://github.com/pwndbg/pwndbg/issues/324
 
  #### Pull Requests
 
-- https://github.com/pwndbg/pwndbg/pull/3351
+- https://github.com/pwndbg/pwndbg/pull/335
 
 ####  Blog Posts
 
-- https://dev.to/kkrishnan10/week-1-my-first-open-source-contribution-hacktoberfest-2025-28pk
+- https://dev.to/kkrishnan10/week-1-my-first-open-source-contribution-hacktoberfest-2025-28p
 
 ---
 
