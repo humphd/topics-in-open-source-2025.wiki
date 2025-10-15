@@ -335,14 +335,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/amitmerchant1990/notepad/issues/57
+- https://github.com/niccokunzmann/open-web-calendar/issues/951
 
 ##### Pull Requests
 
 - https://github.com/amitmerchant1990/notepad/pull/58
+- https://github.com/niccokunzmann/open-web-calendar/pull/986
 
 ##### Blog Posts
 
 - https://dev.to/denisc96/hacktoberfest-the-first-pull-request-4ek7
+- https://dev.to/denisc96/hacktoberfest-week2-bug-fixing-15ka
 
 ---
 #### [kkrishnan10](https://github.com/kkrishnan10) - Karthika Krishnan
