@@ -233,14 +233,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/TemaDeveloper/library_proj/issues/17
+- https://github.com/JessieVela/cat-card-battle/issues/23
 
 ##### Pull Requests
 
 - https://github.com/TemaDeveloper/library_proj/pull/18
+- https://github.com/JessieVela/cat-card-battle/pull/24
 
 ##### Blog Posts
 
-- https://www.parkerchenca.com/en/article/280f0ccf-d7f8-80ce-aab1-d3d8ecf1e0a3 (Updated)
+- https://www.parkerchenca.com/en/article/280f0ccf-d7f8-80ce-aab1-d3d8ecf1e0a3 (Week 1, Updated)
+- https://www.parkerchenca.com/en/article/284f0ccf-d7f8-80c1-9236-e7025226e10b (Week 2)
 
 ---
 
