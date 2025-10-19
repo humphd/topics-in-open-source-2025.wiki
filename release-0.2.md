@@ -359,14 +359,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
  #### Issues
 
 - https://github.com/pwndbg/pwndbg/issues/324
+- https://github.com/responsively-org/responsively-app/issues/1407
 
  #### Pull Requests
 
 - https://github.com/pwndbg/pwndbg/pull/335
+- https://github.com/responsively-org/responsively-app/pull/1436
 
 ####  Blog Posts
 
 - https://dev.to/kkrishnan10/week-1-my-first-open-source-contribution-hacktoberfest-2025-28p
+- https://dev.to/kkrishnan10/improving-responsively-app-documentation-week-2-of-hacktoberfest-2c60
 
 ---
 
