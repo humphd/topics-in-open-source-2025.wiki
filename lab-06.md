@@ -83,4 +83,10 @@ When you have completed all the requirements above, please add your details belo
 1. Blog Post about Writing the same Feature in your Project: https://dev.to/{your-name}/announcing-my-new-feature
 1. GitHub Commit https://github.com/{your-username}/{your-repo}/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca
 
+
+### Oleksandra Kordonets
+
+1. Blog Post about Code Reading Analysis of Repomix Feature: https://dev.to/{your-name}/reading-repomix-code
+1. Blog Post about Writing the same Feature in your Project: https://dev.to/{your-name}/announcing-my-new-feature
+1. [GitHub Commit](https://github.com/OleksandraKordonets/Repository-Context-Packager/commit/f41d59ad28426e5bb7e65b6f3986b35718eecfd6)
 ***
