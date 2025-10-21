@@ -87,6 +87,6 @@ When you have completed all the requirements above, please add your details belo
 ### Oleksandra Kordonets
 
 1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/oleksandrakordonets/code-reading-analysis-understanding-the-repomix-compress-feature-264p)
-1. Blog Post about Writing the same Feature in your Project: https://dev.to/{your-name}/announcing-my-new-feature
+1. [Blog Post about Writing the same Feature in your Project](https://dev.to/oleksandrakordonets/adding-a-compress-feature-to-my-cli-tool-28mc)
 1. [GitHub Commit](https://github.com/OleksandraKordonets/Repository-Context-Packager/commit/f41d59ad28426e5bb7e65b6f3986b35718eecfd6)
 ***
