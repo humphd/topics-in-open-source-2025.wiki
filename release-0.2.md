@@ -381,10 +381,12 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/arya2004/gobanter/issues/6
+- https://github.com/DFanso/commit-msg/issues/85
 
 ##### Pull Requests
 
 - https://github.com/arya2004/gobanter/pull/25
+- https://github.com/DFanso/commit-msg/pull/126
 
 ##### Blog Posts
 
