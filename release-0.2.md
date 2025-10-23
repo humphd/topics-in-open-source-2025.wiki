@@ -382,11 +382,13 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/arya2004/gobanter/issues/6
 - https://github.com/DFanso/commit-msg/issues/85
+- https://github.com/ludo-technologies/pyscn/issues/175
 
 ##### Pull Requests
 
 - https://github.com/arya2004/gobanter/pull/25
 - https://github.com/DFanso/commit-msg/pull/126
+- https://github.com/ludo-technologies/pyscn/pull/213
 
 ##### Blog Posts
 
