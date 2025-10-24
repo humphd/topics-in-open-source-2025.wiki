@@ -223,7 +223,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 - https://dev.to/elsad_humbetli_0971c995ce/how-i-made-my-first-successful-hacktoberfest-pull-request-50a2
-- [TODO]()
+- https://dev.to/elsad_humbetli_0971c995ce/diving-into-design-patterns-via-hacktoberfest-1gd1
 
 
 ---
