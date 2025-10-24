@@ -196,7 +196,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-- https://student.blog.com/hacktoberfest-week-one
+- https://dev.to/david_rivera_8d845b35931e/a-high-level-overview-of-address-spaces-their-place-in-clangir-5e0k
 - https://student.blog.com/hacktoberfest-week-two
 - https://student.blog.com/hacktoberfest-week-three
 - https://student.blog.com/hacktoberfest-week-four
