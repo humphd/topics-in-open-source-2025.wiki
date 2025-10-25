@@ -157,14 +157,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/AryanVBW/NIRMAAN/issues/3
 - https://github.com/tonybaloney/vscode-pets/issues/813
-- https://github.com/example3/issues/3
+- https://github.com/physicshub/physicshub.github.io/issues/14
 - https://github.com/example4/issues/4
 
 ##### Pull Requests
 
 - https://github.com/AryanVBW/NIRMAAN/pull/6
 - https://github.com/tonybaloney/vscode-pets/pull/815
-- https://github.com/example3/pull/3
+- https://github.com/physicshub/physicshub.github.io/pull/89
 - https://github.com/example4/pull/4
 
 ##### Blog Posts
