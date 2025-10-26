@@ -97,3 +97,10 @@ When you have completed all the requirements above, please add your details belo
 1. [Blog Post about Writing the same Feature in your Project](https://dev.to/kphero/osd-lab-6-1nak)
 1. [GitHub Commit](https://github.com/kphero/repository-context-packager/commit/1f08bf3f9c6e708a14a360c0b5fc332c908fec39)
 ***
+
+### Dharam Ghevariya
+
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/dharam_ghevariya_0d946c37/token-count-optimization-feature-on-repomix-528h)
+1. [Blog Post about Writing the same Feature in your Project](https://dev.to/dharam_ghevariya_0d946c37/implementing-token-count-optimization-in-repo-contextr-1bkg)
+1. [GitHub Commit](https://github.com/dharamghevariya/repo-contextr/commit/d64a09bb9c37fd89c2fa9aa415bbfd3568683bf2)
+***
