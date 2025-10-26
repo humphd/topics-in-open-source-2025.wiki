@@ -90,3 +90,10 @@ When you have completed all the requirements above, please add your details belo
 1. [Blog Post about Writing the same Feature in your Project](https://dev.to/oleksandrakordonets/adding-a-compress-feature-to-my-cli-tool-28mc)
 1. [GitHub Commit](https://github.com/OleksandraKordonets/Repository-Context-Packager/commit/f41d59ad28426e5bb7e65b6f3986b35718eecfd6)
 ***
+
+### Kyle Homen
+
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/kphero/reading-the-code-repomix-15gd)
+1. [Blog Post about Writing the same Feature in your Project](https://dev.to/kphero/osd-lab-6-1nak)
+1. [GitHub Commit](https://github.com/kphero/repository-context-packager/commit/1f08bf3f9c6e708a14a360c0b5fc332c908fec39)
+***
