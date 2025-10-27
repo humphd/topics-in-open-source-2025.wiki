@@ -115,8 +115,8 @@ When you have completed all the requirements above, please add your details belo
 ### Baihua Chen
 
 1. [Blog Post about Code Reading Analysis of Repomix Feature](https://www.parkerchenca.com/en/article/299f0ccf-d7f8-8038-bdce-e2eaeb126e8c)
-1. WIP
-1. WIP
+1. [Blog Post about Writing the same Feature in your Project](https://www.parkerchenca.com/en/article/299f0ccf-d7f8-8096-b7ea-fbe88c540de7)
+1. [GitHub PR](https://github.com/BHChen24/repo2context/pull/31) | [GitHub Commits](https://github.com/BHChen24/repo2context/pull/31/commits) Have several commits for the feature.
 ***
 
 ### Karthika Krishnan
