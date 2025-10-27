@@ -171,7 +171,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://dev.to/oleksandrakordonets/hacktoberfest-contribution-readme-creation-4l24
 - https://dev.to/oleksandrakordonets/adding-a-new-feature-to-vscode-pets-project-221f
-- https://student.blog.com/hacktoberfest-week-three
+- https://dev.to/oleksandrakordonets/fixing-the-bouncingball-trail-background-bug-4p9f
 - https://student.blog.com/hacktoberfest-week-four
 - https://student.blog.com/hacktoberfest-recap
 
