@@ -104,3 +104,10 @@ When you have completed all the requirements above, please add your details belo
 1. [Blog Post about Writing the same Feature in your Project](https://dev.to/dharam_ghevariya_0d946c37/implementing-token-count-optimization-in-repo-contextr-1bkg)
 1. [GitHub Commit](https://github.com/dharamghevariya/repo-contextr/commit/d64a09bb9c37fd89c2fa9aa415bbfd3568683bf2)
 ***
+
+### Sheng-Lin Yang
+
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/slyang08/understanding-a-new-feature-from-repomix-1gf)
+1. [Blog Post about Writing the same Feature in your Project(WIP)]()
+1. [GitHub Commit(WIP)]()
+***
