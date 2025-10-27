@@ -402,6 +402,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
+- https://github.com/rolldown/tsdown/issues/530 (Closed as not planned) 
 - https://github.com/soybeanjs/soybean-admin/issues/834
 - https://github.com/tylerapear/NESY-Engine/issues/55
 - https://github.com/tryandromeda/andromeda/issues/181
