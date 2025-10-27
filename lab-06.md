@@ -132,3 +132,7 @@ When you have completed all the requirements above, please add your details belo
 1. [Blog Post about Writing the same Feature in your Project](https://dev.to/jongwan93/multi-format-outputs-for-repocodepackager-2i17)
 1. [GitHub Commit](https://github.com/Jongwan93/Repo_Code_packager/commit/bf25830b018228b956bac86640b0626430368e82)
 ***
+
+### Elshad Humbatli
+
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/elsad_humbetli_0971c995ce/code-analysis-repomix-3pbg)
