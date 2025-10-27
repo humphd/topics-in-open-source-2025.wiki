@@ -256,17 +256,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://github.com/StanfordVL/BEHAVIOR-1K/issues/1845
 - https://github.com/scikit-learn/scikit-learn/issues/32315
+- https://github.com/dagster-io/dagster/issues/32574
 
 ##### Pull Requests
 
 - [WIP]https://github.com/StanfordVL/BEHAVIOR-1K/pull/1848
 - https://github.com/scikit-learn/scikit-learn/pull/32444
 - https://github.com/scikit-learn/scikit-learn/pull/32445
+- https://github.com/dagster-io/dagster/pull/32650
 
 ##### Blog Posts
 
 - https://dev.to/jongwan93/my-first-pull-request-for-open-source-project-3jp4
 - https://dev.to/jongwan93/my-second-pr-how-i-bounced-back-and-contributed-to-scikit-learn-3a51
+- WIP
 
 ---
 
