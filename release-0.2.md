@@ -398,3 +398,22 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - 
 
 ---
+#### [whyang9701](https://github.com/whyang9701) - Wen-Hao Yang
+
+##### Issues
+
+- https://github.com/soybeanjs/soybean-admin/issues/834
+- https://github.com/tylerapear/NESY-Engine/issues/55
+- https://github.com/tryandromeda/andromeda/issues/181
+
+
+##### Pull Requests
+
+- https://github.com/soybeanjs/soybean-admin/pull/845
+- https://github.com/tylerapear/NESY-Engine/pull/76
+
+##### Blog Posts
+
+-
+
+---
