@@ -111,3 +111,10 @@ When you have completed all the requirements above, please add your details belo
 1. [Blog Post about Writing the same Feature in your Project](https://dev.to/slyang08/new-feature-with-token-count-3ic)
 1. [GitHub Commit](https://github.com/slyang08/repo-snapshot/commit/6a343dc425c9c47a1fd7b2b78c0659895b30917e)
 ***
+
+### Baihua Chen
+
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://www.parkerchenca.com/en/article/299f0ccf-d7f8-8038-bdce-e2eaeb126e8c)
+1. WIP
+1. WIP
+***
