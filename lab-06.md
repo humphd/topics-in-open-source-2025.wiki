@@ -108,6 +108,6 @@ When you have completed all the requirements above, please add your details belo
 ### Sheng-Lin Yang
 
 1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/slyang08/understanding-a-new-feature-from-repomix-1gf)
-1. [Blog Post about Writing the same Feature in your Project(WIP)]()
-1. [GitHub Commit(WIP)]()
+1. [Blog Post about Writing the same Feature in your Project](https://dev.to/slyang08/new-feature-with-token-count-3ic)
+1. [GitHub Commit](https://github.com/slyang08/repo-snapshot/commit/6a343dc425c9c47a1fd7b2b78c0659895b30917e)
 ***
