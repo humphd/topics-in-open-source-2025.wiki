@@ -125,3 +125,10 @@ When you have completed all the requirements above, please add your details belo
 1. [Blog Post about Writing the same Feature in your Project](https://dev.to/kkrishnan10/lab-6-writing-the-git-aware-ignore-feature-in-my-project-5420)
 1. [GitHub Commit](https://github.com/kkrishnan10/ContextWeaver/commit/96dc41e559440927ec1ccde8335e6cfa25b68302)
 ***
+
+### Steven Hur
+
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/jongwan93/a-deep-dive-into-repomix-how-a-simple-style-flag-powers-multiple-output-formats-1caa)
+1. [Blog Post about Writing the same Feature in your Project](https://dev.to/jongwan93/multi-format-outputs-for-repocodepackager-2i17)
+1. [GitHub Commit](https://github.com/Jongwan93/Repo_Code_packager/commit/bf25830b018228b956bac86640b0626430368e82)
+***
