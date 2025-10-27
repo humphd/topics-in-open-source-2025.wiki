@@ -246,7 +246,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://www.parkerchenca.com/en/article/280f0ccf-d7f8-80ce-aab1-d3d8ecf1e0a3 (Week 1, Updated)
 - https://www.parkerchenca.com/en/article/284f0ccf-d7f8-80c1-9236-e7025226e10b (Week 2)
-- WIP
+- https://www.parkerchenca.com/en/article/299f0ccf-d7f8-8036-882d-e00c8b303b4d (Week 3)
 
 ---
 
