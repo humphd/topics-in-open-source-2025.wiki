@@ -118,3 +118,10 @@ When you have completed all the requirements above, please add your details belo
 1. WIP
 1. WIP
 ***
+
+### Karthika Krishnan
+
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/kkrishnan10/code-reading-analysis-repomix-ignore-feature-mem)
+1. [Blog Post about Writing the same Feature in your Project](https://dev.to/kkrishnan10/lab-6-writing-the-git-aware-ignore-feature-in-my-project-5420)
+1. [GitHub Commit](https://github.com/kkrishnan10/ContextWeaver/commit/96dc41e559440927ec1ccde8335e6cfa25b68302)
+***
