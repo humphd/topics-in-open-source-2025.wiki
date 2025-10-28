@@ -193,14 +193,17 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 **Issue 2:**
   - https://github.com/iree-org/iree/pull/22236
 
+**Issue 3:**
+- https://github.com/gfx-rs/wgpu/issues/7105
+
 
 ##### Blog Posts
 
 - https://dev.to/david_rivera_8d845b35931e/a-high-level-overview-of-address-spaces-their-place-in-clangir-5e0k
 - https://student.blog.com/hacktoberfest-week-two
-- https://student.blog.com/hacktoberfest-week-three
+- https://dev.to/david_rivera_8d845b35931e/the-process-of-immersing-myself-in-a-new-oss-project-wgpu-43a
 - https://student.blog.com/hacktoberfest-week-four
-- https://student.blog.com/hacktoberfest-recap
+
 
 ---
 
