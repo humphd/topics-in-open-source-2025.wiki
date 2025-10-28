@@ -139,6 +139,12 @@ When you have completed all the requirements above, please add your details belo
 1. [WIP]
 1. [GitHub Commit](https://github.com/ElshadHu/RepositoryContextPackager/commit/43143cabc2a7fc749a46f23f01b9f545f7004fdc)
 ***
+### Wen-Hao Yang
+
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/whyang9701/what-is-my-way-to-trace-feature-in-the-new-project-39o6)
+1. [Blog Post about Writing the same Feature in your Project](https://dev.to/whyang9701/new-remote-feature-in-the-repopal-49jc)
+1. [GitHub Commit](https://github.com/whyang9701/repopal/commit/84e0a1524bfc18e109d1f8c4cfd1435aa4d04c9f)
+***
 
 ### Aubrey Du
 
