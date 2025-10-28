@@ -138,3 +138,11 @@ When you have completed all the requirements above, please add your details belo
 1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/elsad_humbetli_0971c995ce/code-analysis-repomix-3pbg)
 1. [WIP]
 1. [GitHub Commit](https://github.com/ElshadHu/RepositoryContextPackager/commit/43143cabc2a7fc749a46f23f01b9f545f7004fdc)
+***
+
+### Aubrey Du
+
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/aubreyddd/exploring-repomix-and-learning-from-its-feature-733)
+1. [Blog Post about Writing the same Feature in your Project](https://dev.to/aubreyddd/implementing-new-feature-in-repository-context-packager-2n83)
+1. [GitHub Commit](https://github.com/AubreyDDD/Repository-Context-Packager/commit/a1e2eee8e183aed702e0d5add098806a0befa03b)
+***
