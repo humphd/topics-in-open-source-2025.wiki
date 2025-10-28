@@ -341,14 +341,20 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
  #### Issues
 
 - https://github.com/tylerapear/NESY-Engine/issues/61
+- https://github.com/OpenCTI-Platform/opencti/issues/12824
+- https://github.com/kestra-io/kestra/issues/12090
 
  #### Pull Requests
 
 - https://github.com/tylerapear/NESY-Engine/pull/68
+- https://github.com/OpenCTI-Platform/opencti/pull/12967
+- https://github.com/kestra-io/kestra/pull/12148
 
 ####  Blog Posts
 
 - https://dev.to/hsachdeva9/my-first-pr-into-the-hactoberfest-3da3
+- https://dev.to/hsachdeva9/-fixing-playbook-update-drawer-title-in-opencti-371g
+- https://dev.to/hsachdeva9/hactoberfests-week-3-fixing-a-type-casting-issue-in-kestras-chunk-pebble-filter-124f
 ---
 
 #### [DenisC96](https://github.com/DenisC96) - Hok Kan Cheung
