@@ -152,3 +152,7 @@ When you have completed all the requirements above, please add your details belo
 1. [Blog Post about Writing the same Feature in your Project](https://dev.to/aubreyddd/implementing-new-feature-in-repository-context-packager-2n83)
 1. [GitHub Commit](https://github.com/AubreyDDD/Repository-Context-Packager/commit/a1e2eee8e183aed702e0d5add098806a0befa03b)
 ***
+
+### David Rivera
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/david_rivera_8d845b35931e/osd600-lab-6-repomixs-token-count-tree-feature-and-its-prototyping-in-rust-2a2m)
+1. [Github Commit](https://github.com/RiverDave/rust-cli-tool/pull/39/commits)
