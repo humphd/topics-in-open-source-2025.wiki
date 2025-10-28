@@ -136,3 +136,5 @@ When you have completed all the requirements above, please add your details belo
 ### Elshad Humbatli
 
 1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/elsad_humbetli_0971c995ce/code-analysis-repomix-3pbg)
+1. [WIP]
+1. [GitHub Commit](https://github.com/ElshadHu/RepositoryContextPackager/commit/43143cabc2a7fc749a46f23f01b9f545f7004fdc)
