@@ -315,16 +315,19 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/cloudinary-community/cloudinary-util/issues/237
 - https://github.com/cloudinary-community/cloudinary-util/issues/233
 - https://github.com/cloudinary-community/cloudinary-util/issues/232
+- https://github.com/cloudinary-community/next-cloudinary/issues/592
 
 ##### Pull Requests
 
 - https://github.com/cloudinary-community/cloudinary-util/pull/238
 - https://github.com/cloudinary-community/cloudinary-util/pull/240
 - https://github.com/cloudinary-community/cloudinary-util/pull/241
+- https://github.com/cloudinary-community/next-cloudinary/pull/636
 
 ##### Blog Posts
 
 - https://dev.to/dharam_ghevariya_0d946c37/first-week-of-hacktoberfest-7of
+- https://dev.to/dharam_ghevariya_0d946c37/continuing-the-hacktoberfest-with-cloudinary-4aip
 
 ---
 #### [hsachdeva9](https://github.com/hsachdeva9) - Hitesh Sachdeva
