@@ -275,7 +275,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/jongwan93/my-first-pull-request-for-open-source-project-3jp4
 - https://dev.to/jongwan93/my-second-pr-how-i-bounced-back-and-contributed-to-scikit-learn-3a51
 - https://dev.to/jongwan93/fixing-type-hints-for-callable-objects-with-custom-signatures-in-dagster-3j73
-- WIP
+- https://dev.to/jongwan93/optuna-f-string-refactoring-2043
 
 ---
 
