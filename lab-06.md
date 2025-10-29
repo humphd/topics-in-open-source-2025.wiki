@@ -164,11 +164,6 @@ When you have completed all the requirements above, please add your details belo
 1. [GitHub Commit](https://github.com/hsachdeva9/share-my-repo/commit/a3e2c02fbe35a4d9a556d8ea54d39001271c458f)
 ***
 
-### David Rivera
-1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/david_rivera_8d845b35931e/osd600-lab-6-repomixs-token-count-tree-feature-and-its-prototyping-in-rust-2a2m)
-1. [Github Commit](https://github.com/RiverDave/rust-cli-tool/pull/39/commits)
-***
-
 ### Hok Kan Cheung
 
 1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/denisc96/read-and-learn-from-open-source-projects-4ch5)
