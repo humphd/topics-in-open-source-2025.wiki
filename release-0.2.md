@@ -264,7 +264,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Pull Requests
 
-- [WIP]https://github.com/StanfordVL/BEHAVIOR-1K/pull/1848
+- https://github.com/StanfordVL/BEHAVIOR-1K/pull/1882
 - https://github.com/scikit-learn/scikit-learn/pull/32444
 - https://github.com/scikit-learn/scikit-learn/pull/32445
 - https://github.com/dagster-io/dagster/pull/32650
