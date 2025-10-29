@@ -183,6 +183,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 1. https://github.com/llvm/llvm-project/issues/160386
 2. https://github.com/iree-org/iree/issues/22047
+3. https://github.com/gfx-rs/wgpu/issues/7105
 
 ##### Pull Requests
 **Issue 1:**
@@ -194,7 +195,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
   - https://github.com/iree-org/iree/pull/22236
 
 **Issue 3:**
-- https://github.com/gfx-rs/wgpu/issues/7105
+- https://github.com/gfx-rs/wgpu/pull/8432
 
 
 ##### Blog Posts
