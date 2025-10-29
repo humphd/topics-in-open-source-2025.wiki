@@ -270,6 +270,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/scikit-learn/scikit-learn/pull/32445
 - https://github.com/dagster-io/dagster/pull/32650
 - https://github.com/optuna/optuna/pull/6320
+- https://github.com/optuna/optuna/pull/6323
 
 ##### Blog Posts
 
