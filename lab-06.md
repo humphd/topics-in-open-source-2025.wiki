@@ -156,3 +156,10 @@ When you have completed all the requirements above, please add your details belo
 ### David Rivera
 1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/david_rivera_8d845b35931e/osd600-lab-6-repomixs-token-count-tree-feature-and-its-prototyping-in-rust-2a2m)
 1. [Github Commit](https://github.com/RiverDave/rust-cli-tool/pull/39/commits)
+***
+### Hitesh Sachdeva
+
+1. [Blog Post about Code Reading Analysis of Repomix Feature](https://dev.to/hsachdeva9/understanding-the-gitignore-feature-in-repomix-a-technical-deep-dive-4lf)
+1. [Blog Post about Writing the same Feature in your Project](https://dev.to/hsachdeva9/adding-gitignore-support-to-share-my-repo-a-new-feature-to-streamline-repository-analysis-3f95)
+1. [GitHub Commit](https://github.com/hsachdeva9/share-my-repo/commit/a3e2c02fbe35a4d9a556d8ea54d39001271c458f)
+***
