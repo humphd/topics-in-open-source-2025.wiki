@@ -375,18 +375,22 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/amitmerchant1990/notepad/issues/57
 - https://github.com/niccokunzmann/open-web-calendar/issues/951
 - https://github.com/januschung/math-worksheet-generator/issues/51
+- https://github.com/januschung/math-worksheet-generator/issues/53
 
 ##### Pull Requests
 
 - https://github.com/amitmerchant1990/notepad/pull/58
 - https://github.com/niccokunzmann/open-web-calendar/pull/986
 - https://github.com/januschung/math-worksheet-generator/pull/52
+- https://github.com/januschung/math-worksheet-generator/pull/55
 
 ##### Blog Posts
 
 - https://dev.to/denisc96/hacktoberfest-the-first-pull-request-4ek7
 - https://dev.to/denisc96/hacktoberfest-week2-bug-fixing-15ka
 - https://dev.to/denisc96/hacktoberfest-3rd-pull-request-adding-new-feature-5baa
+- https://dev.to/denisc96/hacktoberfest-last-pull-request-writing-test-3ljj
+- https://dev.to/denisc96/hacktoberfest-recap-4p9p
 
 ---
 #### [kkrishnan10](https://github.com/kkrishnan10) - Karthika Krishnan
