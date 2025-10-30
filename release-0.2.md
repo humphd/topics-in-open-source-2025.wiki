@@ -286,10 +286,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/flowglad/flowglad/issues/539
+- https://github.com/erxes/erxes/issues/6423
+- https://github.com/hiero-ledger/hiero-sdk-python/issues/377
+- https://github.com/architech-devs/make-it-oss/issues/35
 
 ##### Pull Requests
 
 - https://github.com/flowglad/flowglad/pull/549
+- https://github.com/erxes/erxes/pull/6480
+- https://github.com/hiero-ledger/hiero-sdk-python/pull/413
+- https://github.com/architech-devs/make-it-oss/pull/38
 
 ##### Blog Posts
 
