@@ -401,7 +401,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/hsachdeva9/my-first-pr-into-the-hactoberfest-3da3
 - https://dev.to/hsachdeva9/-fixing-playbook-update-drawer-title-in-opencti-371g
 - https://dev.to/hsachdeva9/hactoberfests-week-3-fixing-a-type-casting-issue-in-kestras-chunk-pebble-filter-124f
-- WIP
+- https://dev.to/hsachdeva9/hacktoberfest-week-4-improving-datamapper-logic-in-kaoto-1l14
 ---
 
 #### [DenisC96](https://github.com/DenisC96) - Hok Kan Cheung
