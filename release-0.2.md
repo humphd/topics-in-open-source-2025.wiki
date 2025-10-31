@@ -306,6 +306,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/aubreyddd/hacktoberfest-pr-a-tiny-code-change-5165
 - https://dev.to/aubreyddd/hacktoberfest-pr-cleaning-up-code-44d3
 - https://dev.to/aubreyddd/hacktoberfest-contribution-feature-implement-in-make-it-oss-3dco
+- https://dev.to/aubreyddd/my-hacktoberfest-2025-journey-from-first-pr-to-four-projects-2c0l
 
 ---
 
