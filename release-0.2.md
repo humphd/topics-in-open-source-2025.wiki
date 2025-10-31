@@ -459,19 +459,24 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Issues
 
+- https://github.com/uptouplaksh/Open-Source-DS-Algo/issues/28
 - https://github.com/arya2004/gobanter/issues/6
 - https://github.com/DFanso/commit-msg/issues/85
 - https://github.com/ludo-technologies/pyscn/issues/175
 
 ##### Pull Requests
 
+- https://github.com/uptouplaksh/Open-Source-DS-Algo/pull/91
 - https://github.com/arya2004/gobanter/pull/25
 - https://github.com/DFanso/commit-msg/pull/126
 - https://github.com/ludo-technologies/pyscn/pull/213
 
 ##### Blog Posts
 
-- 
+- https://dev.to/slyang08/first-contribution-in-hacktoberfest-5eh7
+-
+-
+-
 
 ---
 #### [whyang9701](https://github.com/whyang9701) - Wen-Hao Yang
