@@ -257,6 +257,30 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ---
 
+#### [Abdulgafar4](https://github.com/Abdulgafar4) - Abdulgafar Tajudeen
+
+##### Issues
+
+- https://github.com/physicshub/physicshub.github.io/issues/15
+- https://github.com/physicshub/physicshub.github.io/issues/15
+- https://github.com/OpsiMate/OpsiMate/issues/466
+
+##### Pull Requests
+
+- https://github.com/physicshub/physicshub.github.io/pull/46
+- https://github.com/physicshub/physicshub.github.io/pull/70
+- https://github.com/OpsiMate/OpsiMate/pull/482
+
+##### Blog Posts
+
+- https://student.blog.com/hacktoberfest-week-one
+- https://student.blog.com/hacktoberfest-week-two
+- https://student.blog.com/hacktoberfest-week-three
+- https://student.blog.com/hacktoberfest-week-four
+- https://student.blog.com/hacktoberfest-recap
+
+---
+
 #### [Jongwan93](https://github.com/Jongwan93) - Steven Hur
 
 ##### Issues
