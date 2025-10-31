@@ -464,3 +464,18 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 -
 
 ---
+#### [CynthiaFotso](https://github.com/CynthiaFotso) - Cynthia Fotso
+
+##### Issues
+
+- https://github.com/hiero-ledger/hiero-sdk-python/issues/680
+
+##### Pull Requests
+
+- https://github.com/hiero-ledger/hiero-sdk-python/pull/696
+
+##### Blog Posts
+
+- https://dev.to/cynthia_f/hacktoberfest-contribution-hiero-sdk-python-2cg6
+
+---
