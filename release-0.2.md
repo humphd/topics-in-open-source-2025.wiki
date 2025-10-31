@@ -455,12 +455,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/soybeanjs/soybean-admin/issues/834
 - https://github.com/tylerapear/NESY-Engine/issues/55
 - https://github.com/tryandromeda/andromeda/issues/181
+- https://github.com/lxc/incus/issues/2594
 
 
 ##### Pull Requests
 
 - https://github.com/soybeanjs/soybean-admin/pull/845
 - https://github.com/tylerapear/NESY-Engine/pull/76
+- https://github.com/lxc/incus/pull/2595
 
 ##### Blog Posts
 
