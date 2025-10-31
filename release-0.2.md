@@ -340,6 +340,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/cloudinary-community/cloudinary-util/issues/233
 - https://github.com/cloudinary-community/cloudinary-util/issues/232
 - https://github.com/cloudinary-community/next-cloudinary/issues/592
+- https://github.com/OpsiMate/OpsiMate/issues/251
 
 ##### Pull Requests
 
@@ -347,6 +348,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/cloudinary-community/cloudinary-util/pull/240
 - https://github.com/cloudinary-community/cloudinary-util/pull/241
 - https://github.com/cloudinary-community/next-cloudinary/pull/636
+- https://github.com/OpsiMate/OpsiMate/pull/535
 
 ##### Blog Posts
 
