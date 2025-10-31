@@ -378,6 +378,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 - https://dev.to/dharam_ghevariya_0d946c37/first-week-of-hacktoberfest-7of
 - https://dev.to/dharam_ghevariya_0d946c37/continuing-the-hacktoberfest-with-cloudinary-4aip
+- https://dev.to/dharam_ghevariya_0d946c37/tackling-bigger-challenges-and-exploring-new-repositories-in-hacktoberfest-2g37
 
 ---
 #### [hsachdeva9](https://github.com/hsachdeva9) - Hitesh Sachdeva
