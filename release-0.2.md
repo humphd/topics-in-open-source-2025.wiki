@@ -303,6 +303,9 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 - https://dev.to/aubreyddd/my-first-hacktoberfest-contribution-experience-3jn4
+- https://dev.to/aubreyddd/hacktoberfest-pr-a-tiny-code-change-5165
+- https://dev.to/aubreyddd/hacktoberfest-pr-cleaning-up-code-44d3
+- https://dev.to/aubreyddd/hacktoberfest-contribution-feature-implement-in-make-it-oss-3dco
 
 ---
 
