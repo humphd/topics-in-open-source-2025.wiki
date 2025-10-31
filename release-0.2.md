@@ -239,18 +239,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/TemaDeveloper/library_proj/issues/17
 - https://github.com/JessieVela/cat-card-battle/issues/23
 - https://github.com/OpsiMate/OpsiMate/issues/517
+- https://github.com/OpsiMate/OpsiMate/issues/371
 
 ##### Pull Requests
 
 - https://github.com/TemaDeveloper/library_proj/pull/18
 - https://github.com/JessieVela/cat-card-battle/pull/24
 - https://github.com/OpsiMate/OpsiMate/pull/521
+- https://github.com/OpsiMate/OpsiMate/pull/537
 
 ##### Blog Posts
 
 - https://www.parkerchenca.com/en/article/280f0ccf-d7f8-80ce-aab1-d3d8ecf1e0a3 (Week 1, Updated)
 - https://www.parkerchenca.com/en/article/284f0ccf-d7f8-80c1-9236-e7025226e10b (Week 2)
 - https://www.parkerchenca.com/en/article/299f0ccf-d7f8-8036-882d-e00c8b303b4d (Week 3)
+- https://www.parkerchenca.com/en/article/29df0ccf-d7f8-8034-bd26-ee506df0836d (Week 4)
 
 ---
 
