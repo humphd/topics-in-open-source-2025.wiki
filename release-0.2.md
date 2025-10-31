@@ -400,18 +400,21 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/pwndbg/pwndbg/issues/324
 - https://github.com/responsively-org/responsively-app/issues/1407
 - https://github.com/public-apis/public-apis/issues
+- https://github.com/Seed-Pursuit/Hacktoberfest-2025-DSA/issues/18
 
  #### Pull Requests
 
 - https://github.com/pwndbg/pwndbg/pull/335
 - https://github.com/responsively-org/responsively-app/pull/1436
 - https://github.com/public-apis/public-apis/pull/4862
+- https://github.com/Seed-Pursuit/Hacktoberfest-2025-DSA/pull/33
 
 ####  Blog Posts
 
 - https://dev.to/kkrishnan10/week-1-my-first-open-source-contribution-hacktoberfest-2025-28p
 - https://dev.to/kkrishnan10/improving-responsively-app-documentation-week-2-of-hacktoberfest-2c60
 - https://dev.to/kkrishnan10/week-3-adding-a-new-api-to-the-public-apis-repository-11p
+- https://dev.to/kkrishnan10/hacktoberfest-week-4-51jo
 
 ---
 
