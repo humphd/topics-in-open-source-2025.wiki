@@ -265,12 +265,14 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/physicshub/physicshub.github.io/issues/15
 - https://github.com/physicshub/physicshub.github.io/issues/15
 - https://github.com/OpsiMate/OpsiMate/issues/466
+- https://github.com/TemaDeveloper/library_proj/issues/13
 
 ##### Pull Requests
 
 - https://github.com/physicshub/physicshub.github.io/pull/46
 - https://github.com/physicshub/physicshub.github.io/pull/70
 - https://github.com/OpsiMate/OpsiMate/pull/482
+- https://github.com/TemaDeveloper/library_proj/pull/20
 
 ##### Blog Posts
 
