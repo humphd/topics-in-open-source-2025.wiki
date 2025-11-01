@@ -477,9 +477,10 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Blog Posts
 
 - https://dev.to/slyang08/first-contribution-in-hacktoberfest-5eh7
--
--
--
+- https://dev.to/slyang08/first-golang-project-i-contributed-aa1
+- https://dev.to/slyang08/open-source-contribution-cli-project-with-llm-4p3c
+- https://dev.to/slyang08/circular-dependency-check-in-python-58p2
+- https://dev.to/slyang08/experiences-in-hacktoberfest-2025-pal
 
 ---
 #### [whyang9701](https://github.com/whyang9701) - Wen-Hao Yang
