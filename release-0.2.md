@@ -344,18 +344,22 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://github.com/hiero-ledger/hiero-sdk-python/issues/363
 - https://github.com/sumanth-0/100LinesOfPythonCode/issues/876
 - https://github.com/HouZenKai/ShooterCarnival/issues/6
+- https://github.com/godotengine/godot/issues/112226
 
 ##### Pull Requests
 
 - https://github.com/hiero-ledger/hiero-sdk-python/pull/411
 - https://github.com/sumanth-0/100LinesOfPythonCode/pull/1069
 - https://github.com/HouZenKai/ShooterCarnival/pull/90
+- https://github.com/godotengine/godot/pull/112262
 
 ##### Blog Posts
 
 - https://dev.to/kphero/hacktoberfest-week-1-53mh
 - https://dev.to/kphero/hacktoberfest-week-2-5115
 - https://dev.to/kphero/hacktoberfest-week-3-563i
+- https://dev.to/kphero/hacktoberfest-week-4-3agh
+- https://dev.to/kphero/hacktoberfest-recap-218n
 
 ---
 
