@@ -276,11 +276,11 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 
 ##### Blog Posts
 
-- https://student.blog.com/hacktoberfest-week-one
-- https://student.blog.com/hacktoberfest-week-two
-- https://student.blog.com/hacktoberfest-week-three
-- https://student.blog.com/hacktoberfest-week-four
-- https://student.blog.com/hacktoberfest-recap
+- https://dev.to/tajudeen_abdulgafar_e0363/improved-theme-system-36h6
+- https://dev.to/tajudeen_abdulgafar_e0363/fixing-dark-mode-issues-7cg
+- https://dev.to/tajudeen_abdulgafar_e0363/adding-url-history-to-integration-creation-92i
+- https://dev.to/tajudeen_abdulgafar_e0363/building-a-frontend-only-authentication-system-knp
+- https://dev.to/tajudeen_abdulgafar_e0363/my-hacktoberfest-2025-journey-55n
 
 ---
 
