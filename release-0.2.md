@@ -515,13 +515,16 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 ##### Issues
 
 - https://github.com/hiero-ledger/hiero-sdk-python/issues/680
+- https://github.com/Colin-Stark/eventServer/issues/18
 
 ##### Pull Requests
 
 - https://github.com/hiero-ledger/hiero-sdk-python/pull/696
+- https://github.com/Colin-Stark/eventServer/pull/19
 
 ##### Blog Posts
 
 - https://dev.to/cynthia_f/hacktoberfest-contribution-hiero-sdk-python-2cg6
+- https://dev.to/cynthia_f/hacktoberfest-participation-event-server-3932
 
 ---
