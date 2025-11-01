@@ -308,6 +308,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/jongwan93/my-second-pr-how-i-bounced-back-and-contributed-to-scikit-learn-3a51
 - https://dev.to/jongwan93/fixing-type-hints-for-callable-objects-with-custom-signatures-in-dagster-3j73
 - https://dev.to/jongwan93/optuna-f-string-refactoring-2043
+- https://dev.to/jongwan93/open-source-journey-29cm (recap)
 
 ---
 
