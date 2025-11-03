@@ -54,11 +54,11 @@ Run your test runner and make sure that your test is executed.  Did any tests fa
 
 After you are satisfied that things work, run your tests one last time to make sure everything passes, then commit your work to the `testing` branch and proceed to the next step.
 
-## Step 2b: More Tests
+## Step 3: More Tests
 
 Pick at least two other parts of your code (e.g., functions, classes, etc) to test and add more tests as you did above.
 
-## Step 3: (Optional) Test Runner Improvements
+## Step 4: (Optional) Test Runner Improvements
 
 Running your tests can become tedious if you have to always run every test.  What if you are working on a particular file/function, and want to run a single test over and over again while you fix a bug?
 
@@ -66,7 +66,7 @@ Find a way to run a single test or test file.
 
 Find a way to have your test runner ***watch*** for changes and run tests automatically when the test or source code is updated.
 
-## Step 3: (Optional) Add Code Coverage Analysis
+## Step 5: (Optional) Add Code Coverage Analysis
 
 It's important to make sure that you are including test cases for as many code paths as possible.  However, how do you know when you're done?  How many test cases are enough? 10? 100? 1000!?
 
@@ -76,13 +76,13 @@ Research a code coverage approach for your chosen testing framework.  There isn'
 
 When you are able to run your coverage command/script and generate a report, determine if there are any obvious test cases you should add for your two test cases above.  Did you miss any code paths?  Are any lines of code being missed?
 
-## Step 4: Merge testing to main
+## Step 6: Merge testing to main
 
 When you're done, **squash and merge** your `testing` branch into your main branch.
 
 Once you have confirmed that all of your testing code and tests have been included on your project's `main` branch on GitHub, you can proceed to the next step.
 
-## Step 5: Write a Blog Post
+## Step 7: Write a Blog Post
 
 When you have completed all of the required steps above, please write a detailed blog post.  In your post, discuss the following:
 
