@@ -229,6 +229,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/elsad_humbetli_0971c995ce/how-i-made-my-first-successful-hacktoberfest-pull-request-50a2
 - https://dev.to/elsad_humbetli_0971c995ce/diving-into-design-patterns-via-hacktoberfest-1gd1
 - https://dev.to/elsad_humbetli_0971c995ce/contributing-while-fixing-api-key-validation-3lm3
+- hhttps://dev.to/elsad_humbetli_0971c995ce/how-i-implemented-search-for-audit-logs-during-my-hacktoberfest-journey-121h
 
 ---
 
