@@ -230,7 +230,7 @@ Please add a section for yourself to this wiki page, copy/pasting the template b
 - https://dev.to/elsad_humbetli_0971c995ce/diving-into-design-patterns-via-hacktoberfest-1gd1
 - https://dev.to/elsad_humbetli_0971c995ce/contributing-while-fixing-api-key-validation-3lm3
 - https://dev.to/elsad_humbetli_0971c995ce/how-i-implemented-search-for-audit-logs-during-my-hacktoberfest-journey-121h
-
+- https://dev.to/elsad_humbetli_0971c995ce/hacktoberfest-recap-3fnk
 ---
 
 #### [BHChen24](https://github.com/BHChen24) - Baihua Chen
