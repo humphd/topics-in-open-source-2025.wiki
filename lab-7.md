@@ -104,3 +104,4 @@ When you have completed all the requirements above, please add your details to t
 | Hitesh Sachdeva | [Blog](https://dev.to/hsachdeva9/how-i-added-testing-to-share-my-repo-project-and-learned-a-lot-2f03) | [Commit-Url](https://github.com/hsachdeva9/share-my-repo/commit/7eb75290cb90b864ffecb78d0e45570f3099552b) |
 | Kyle Homen | [Blog](https://dev.to/kphero/osd600-lab-7-46m6) | [Commit-Url](https://github.com/kphero/repository-context-packager/commit/7c791d3744aa84ccb9d30a55a692e1da0edbd6b0) |
 | Steven Hur | [Blog](https://dev.to/jongwan93/adding-automated-testing-to-my-project-1mkj) | [Commit-Url](https://github.com/Jongwan93/Repo_Code_packager/commit/d3ee69c5ece7286240c4d1a6c50fe3559b033ef9) |
+| Wen-Hao Yang | [Blog](https://dev.to/whyang9701/vitest-html-report-333o) | [Commit-Url](https://github.com/whyang9701/repopal/commit/1b0b0b37960e4e4bf47f6f9ea18e9747d2ec35c1) |
