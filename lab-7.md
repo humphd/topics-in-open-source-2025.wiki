@@ -99,3 +99,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Testing commit |
 |---------------|-------------------------|----------------|
 | Baihua Chen | [Blog](https://www.parkerchenca.com/en/article/2a3f0ccf-d7f8-806c-b119-c4a06db9db0c) | [Commit-Url](https://github.com/BHChen24/repo2context/pull/36/commits) |
+| Oleksandra Kordonets | [Blog] | [Commit-Url](https://github.com/OleksandraKordonets/Repository-Context-Packager/commit/bae01f36b28327fbbb8f501c1165bb4f5728d732) |
