@@ -101,3 +101,4 @@ When you have completed all the requirements above, please add your details to t
 | Baihua Chen | [Blog](https://www.parkerchenca.com/en/article/2a3f0ccf-d7f8-806c-b119-c4a06db9db0c) | [Commit-Url](https://github.com/BHChen24/repo2context/pull/36/commits) |
 | Oleksandra Kordonets | [Blog](https://dev.to/oleksandrakordonets/adding-unit-tests-to-repo-context-packager-3n2o) | [Commit-Url](https://github.com/OleksandraKordonets/Repository-Context-Packager/commit/bae01f36b28327fbbb8f501c1165bb4f5728d732) |
 | Dharam Ghevariya | [Blog-TBD]() | [Commit-Url](https://github.com/dharamghevariya/repo-contextr/commit/6ac98c88085cb4b646f7d5f1848ca6c6bb87fdcb) |
+| Hitesh Sachdeva | [Blog](https://dev.to/hsachdeva9/how-i-added-testing-to-share-my-repo-project-and-learned-a-lot-2f03) | [Commit-Url](https://github.com/hsachdeva9/share-my-repo/commit/7eb75290cb90b864ffecb78d0e45570f3099552b) |
