@@ -110,5 +110,5 @@ When you have completed all the requirements above, please add your details to t
 | Karthika Krishnan | [Blog](https://dev.to/kkrishnan10/lab-7-testing-1o32) | [Commit-Url](https://github.com/kkrishnan10/ContextWeaver/commit/b89565520983f517452af14dd2b19991c72a1f12) |
 | Aubrey Du | [Blog](https://dev.to/aubreyddd/setting-up-testing-for-my-cli-tool-33j1)| [Commit-Url](https://github.com/AubreyDDD/Repository-Context-Packager/commit/a2348eb4b862399a3f7736f7616798e2a69d06e5)
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/unit-testing-for-my-cli-tool-59al)| [Commit-Url](https://github.com/slyang08/repo-snapshot/commit/64a71515517c9a6c6a276ffd097010760ba2d0a1)
-| David Rivera | [Blog](TODO)| [Url](https://github.com/RiverDave/rust-cli-tool/tree/main/tests) -> [Implemented throughout many commits]
+| David Rivera | [Blog](https://dev.to/david_rivera_8d845b35931e/osd600-lab-7-testing-4d5j)| [Url](https://github.com/RiverDave/rust-cli-tool/tree/main/tests) -> [Implemented throughout many commits]
 | Cynthia Fotso | [Blog](TODO) | [Commit-Url](https://github.com/CynthiaFotso/Repository-Context-Packager/commit/9943afa603762d875a5e02e632de0df3db139d9a) |
