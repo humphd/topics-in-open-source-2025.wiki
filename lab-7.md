@@ -109,3 +109,4 @@ When you have completed all the requirements above, please add your details to t
 | Elshad Humbatli | [Blog](https://dev.to/elsad_humbetli_0971c995ce/adding-automated-testing-to-my-cli-tool-24oi) | [Commit-Url](https://github.com/ElshadHu/RepositoryContextPackager/commit/b958afb95bba6b56cdcedb4deacaf9bd46800c84)
 | Karthika Krishnan | [Blog](https://dev.to/kkrishnan10/lab-7-testing-1o32) | [Commit-Url](https://github.com/kkrishnan10/ContextWeaver/commit/b89565520983f517452af14dd2b19991c72a1f12) |
 | Aubrey Du | [Blog](https://dev.to/aubreyddd/setting-up-testing-for-my-cli-tool-33j1)| [Commit-Url](https://github.com/AubreyDDD/Repository-Context-Packager/commit/a2348eb4b862399a3f7736f7616798e2a69d06e5)
+| Sheng-Lin Yang | [Blog](https://dev.to/slyang08/unit-testing-for-my-cli-tool-59al)| [Commit-Url](https://github.com/slyang08/repo-snapshot/commit/64a71515517c9a6c6a276ffd097010760ba2d0a1)
