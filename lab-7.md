@@ -107,3 +107,4 @@ When you have completed all the requirements above, please add your details to t
 | Wen-Hao Yang | [Blog](https://dev.to/whyang9701/vitest-html-report-333o) | [Commit-Url](https://github.com/whyang9701/repopal/commit/1b0b0b37960e4e4bf47f6f9ea18e9747d2ec35c1) |
 | Abdulgafar Tajudeen | [Blog](https://dev.to/tajudeen_abdulgafar_e0363/leveling-up-with-automated-testing-2f0i) | [Commit-Url](https://github.com/Abdulgafar4/repo-context-packager/commit/2736401ce17f001be4245b0e59d97faef4860968) |
 | Elshad Humbatli | [TODO]() | [Commit-Url](https://github.com/ElshadHu/RepositoryContextPackager/commit/b958afb95bba6b56cdcedb4deacaf9bd46800c84)
+| Karthika Krishnan | [Blog](https://dev.to/kkrishnan10/lab-7-testing-1o32) | [Commit-Url](https://github.com/kkrishnan10/ContextWeaver/commit/b89565520983f517452af14dd2b19991c72a1f12) |
