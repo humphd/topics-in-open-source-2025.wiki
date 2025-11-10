@@ -112,5 +112,5 @@ When you have completed all the requirements above, please add your details to t
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/unit-testing-for-my-cli-tool-59al)| [Commit-Url](https://github.com/slyang08/repo-snapshot/commit/64a71515517c9a6c6a276ffd097010760ba2d0a1)
 | David Rivera | [Blog](https://dev.to/david_rivera_8d845b35931e/osd600-lab-7-testing-4d5j)| [Url](https://github.com/RiverDave/rust-cli-tool/tree/main/tests) -> [Implemented throughout many commits]
 | Cynthia Fotso | [Blog](https://dev.to/cynthia_f/mastering-testing-my-journey-with-jest-in-my-project-2bbn) | [Commit-Url](https://github.com/CynthiaFotso/Repository-Context-Packager/commit/9943afa603762d875a5e02e632de0df3db139d9a) |
-| Abhinav | | [Commit-Url](https://github.com/Abhinavintech/Repo-Contextor/commit/a09f984e9b1ef715f76409f311e8e917724d34ae) |
+| Abhinav |[Blog](url) | [Commit-Url](https://github.com/Abhinavintech/Repo-Contextor/commit/a09f984e9b1ef715f76409f311e8e917724d34ae) |
 | Hok Kan Cheung | [Blog](https://dev.to/denisc96/writing-unit-tests-for-my-open-source-project-33j3) | [Commit-URL](https://github.com/DenisC96/Repo-Context-Packager/commit/8f63f3475142f114502fbd04c47b215073a7ac7d) |
