@@ -107,3 +107,4 @@ When you have completed all the requirements above, please add your details to t
 | Name | Blog Post (URL)| Your Repo's Successful GitHub Actions Run (URL)| Testing PR to Another Repo |
 |------|----------------|------------------------------------------------|----------------------------|
 | Aubrey Du | [Blog](https://dev.to/aubreyddd/setting-up-ci-workflow-a-journey-of-testing-and-automation-dlo)| [Github Action](https://github.com/AubreyDDD/Repository-Context-Packager/actions/runs/19305368603)| [PR](https://github.com/slyang08/repo-snapshot/pull/17)|
+| Hok Kan Cheung | [Blog](https://dev.to/denisc96/setting-up-github-actions-ci-workflow-for-my-open-source-project-2g4a) | [Github Action](https://github.com/DenisC96/Repo-Context-Packager/actions/runs/19322459199) | [PR]() |
