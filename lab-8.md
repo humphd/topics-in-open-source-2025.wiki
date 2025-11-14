@@ -114,4 +114,6 @@ When you have completed all the requirements above, please add your details to t
 | Hitesh Sachdeva | [Blog](https://dev.to/hsachdeva9/setting-up-ci-automated-testing-and-linting-for-my-share-my-repo-project-2caj) | [GitHub Action](https://github.com/hsachdeva9/share-my-repo/actions/runs/19355792388) | [PR](https://github.com/OleksandraKordonets/Repository-Context-Packager/pull/18)
 | Dharam Ghevariya | [Blog](https://dev.to/dharam_ghevariya_0d946c37/my-experience-creating-ci-workflows-and-contributing-tests-to-an-existing-project-3hpc) | [GitHub Actions](https://github.com/dharamghevariya/repo-contextr/actions/runs/19350702949) | [PR](https://github.com/Abhinavintech/Repo-Contextor/pull/11) |
 | Oleksandra Kordonets | [Blog] | [GitHub Actions](https://github.com/OleksandraKordonets/Repository-Context-Packager/actions/runs/19376332096) | [PR](https://github.com/kphero/repository-context-packager/pull/18) |
+| Karthika Krishnan | [Blog](https://dev.to/kkrishnan10/lab-8-osd-600-43k2) | [GitHub Actions](https://github.com/kkrishnan10/ContextWeaver/actions/runs/19378028268) | [PR](https://github.com/RiverDave/rust-cli-tool/pull/47) |
+
 
