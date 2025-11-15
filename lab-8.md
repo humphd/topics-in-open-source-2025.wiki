@@ -119,5 +119,5 @@ When you have completed all the requirements above, please add your details to t
 | Elshad Humbatli | [TODO]() | [GitHub Action](https://github.com/ElshadHu/RepositoryContextPackager/actions/runs/19379772403/job/55455808351) | [PR](https://github.com/Abdulgafar4/repo-context-packager/pull/19) |
 | Abhinav | [Blog]() | [Github Actions](https://github.com/dharamghevariya/repo-contextr/actions/runs/19382095402) | [PR](https://github.com/dharamghevariya/repo-contextr/pull/21) |
 | Kyle Homen | [Blog](https://dev.to/kphero/osd600-lab-8-3315) | [GitHub Actions](https://github.com/kphero/repository-context-packager/actions/runs/19376442554) | [PR](https://github.com/hsachdeva9/share-my-repo/pull/17) |
-| Abdulgafar Tajudeen | [Blog]() | [GitHub Actions](https://github.com/Abdulgafar4/repo-context-packager/actions) | [PR](https://github.com/ElshadHu/RepositoryContextPackager/pull/17) |
+| Abdulgafar Tajudeen | [Blog](https://dev.to/tajudeen_abdulgafar_e0363/building-confidence-ci-local-tests-1fn4) | [GitHub Actions](https://github.com/Abdulgafar4/repo-context-packager/actions) | [PR](https://github.com/ElshadHu/RepositoryContextPackager/pull/17) |
 
