@@ -117,4 +117,5 @@ When you have completed all the requirements above, please add your details to t
 | Karthika Krishnan | [Blog](https://dev.to/kkrishnan10/lab-8-osd-600-43k2) | [GitHub Actions](https://github.com/kkrishnan10/ContextWeaver/actions/runs/19378028268) | [PR](https://github.com/RiverDave/rust-cli-tool/pull/47) |
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/setting-up-ci-and-automated-testing-cf0) | [GitHub Actions](https://github.com/slyang08/repo-snapshot/actions/runs/19377067650) | [PR](https://github.com/whyang9701/repopal/pull/19) |
 | Elshad Humbatli | [TODO]() | [GitHub Action](https://github.com/ElshadHu/RepositoryContextPackager/actions/runs/19379772403/job/55455808351) | [TODO]() |
+| Abhinav | [Blog]() | [Github Actions]() | [PR]() |
 
