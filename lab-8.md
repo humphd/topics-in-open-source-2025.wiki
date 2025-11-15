@@ -116,7 +116,7 @@ When you have completed all the requirements above, please add your details to t
 | Oleksandra Kordonets | [Blog] | [GitHub Actions](https://github.com/OleksandraKordonets/Repository-Context-Packager/actions/runs/19376332096) | [PR](https://github.com/kphero/repository-context-packager/pull/18) |
 | Karthika Krishnan | [Blog](https://dev.to/kkrishnan10/lab-8-osd-600-43k2) | [GitHub Actions](https://github.com/kkrishnan10/ContextWeaver/actions/runs/19378028268) | [PR](https://github.com/RiverDave/rust-cli-tool/pull/47) |
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/setting-up-ci-and-automated-testing-cf0) | [GitHub Actions](https://github.com/slyang08/repo-snapshot/actions/runs/19377067650) | [PR](https://github.com/whyang9701/repopal/pull/19) |
-| Elshad Humbatli | [TODO]() | [GitHub Action](https://github.com/ElshadHu/RepositoryContextPackager/actions/runs/19379772403/job/55455808351) | [TODO]() |
+| Elshad Humbatli | [TODO]() | [GitHub Action](https://github.com/ElshadHu/RepositoryContextPackager/actions/runs/19379772403/job/55455808351) | [PR](https://github.com/Abdulgafar4/repo-context-packager/pull/19) |
 | Abhinav | [Blog]() | [Github Actions]() | [PR]() |
 | Kyle Homen | [Blog](https://dev.to/kphero/osd600-lab-8-3315) | [GitHub Actions](https://github.com/kphero/repository-context-packager/actions/runs/19376442554) | [PR](https://github.com/hsachdeva9/share-my-repo/pull/17) |
 | Abdulgafar Tajudeen | [Blog]() | [GitHub Actions](https://github.com/Abdulgafar4/repo-context-packager/actions) | [PR](https://github.com/ElshadHu/RepositoryContextPackager/pull/17) |
