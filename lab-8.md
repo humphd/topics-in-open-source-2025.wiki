@@ -119,4 +119,5 @@ When you have completed all the requirements above, please add your details to t
 | Elshad Humbatli | [TODO]() | [GitHub Action](https://github.com/ElshadHu/RepositoryContextPackager/actions/runs/19379772403/job/55455808351) | [TODO]() |
 | Abhinav | [Blog]() | [Github Actions]() | [PR]() |
 | Kyle Homen | [Blog](https://dev.to/kphero/osd600-lab-8-3315) | [GitHub Actions](https://github.com/kphero/repository-context-packager/actions/runs/19376442554) | [PR](https://github.com/hsachdeva9/share-my-repo/pull/17) |
+| Abdulgafar Tajudeen | [Blog]() | [GitHub Actions](https://github.com/Abdulgafar4/repo-context-packager/actions) | [PR](https://github.com/ElshadHu/RepositoryContextPackager/pull/17) |
 
