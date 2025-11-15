@@ -60,3 +60,13 @@ Add your information and links below:
 1. https://student.blog.com/release-0.3-pr-2
 
 ***
+
+#### [BHChen24](https://github.com/BHChen24) - Baihua Chen
+
+##### Issues
+
+##### Pull Requests
+
+##### Blog Posts
+
+1. https://www.parkerchenca.com/en/article/2aaf0ccf-d7f8-8015-91e1-e557e20be6b3 (Process Report)
