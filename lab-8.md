@@ -121,5 +121,6 @@ When you have completed all the requirements above, please add your details to t
 | Kyle Homen | [Blog](https://dev.to/kphero/osd600-lab-8-3315) | [GitHub Actions](https://github.com/kphero/repository-context-packager/actions/runs/19376442554) | [PR](https://github.com/hsachdeva9/share-my-repo/pull/17) |
 | Abdulgafar Tajudeen | [Blog](https://dev.to/tajudeen_abdulgafar_e0363/building-confidence-ci-local-tests-1fn4) | [GitHub Actions](https://github.com/Abdulgafar4/repo-context-packager/actions) | [PR](https://github.com/ElshadHu/RepositoryContextPackager/pull/17) |
 | Wen-Hao Yang | [Blog](https://dev.to/whyang9701/meet-github-actions-1kop) | [GitHub Actions](https://github.com/whyang9701/repopal/actions/runs/19374029365) | [PR](https://github.com/AubreyDDD/Repository-Context-Packager/pull/15) |
+| David Rivera | [Blog](https://dev.to/david_rivera_8d845b35931e/lab-8-ci-pipelines-60i) | [GitHub Actions](https://github.com/RiverDave/rust-cli-tool/actions/runs/19392511083/job/55487999278) | [PR](https://github.com/BHChen24/repo2context/pull/38) |
 
 
