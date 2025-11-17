@@ -70,3 +70,22 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://www.parkerchenca.com/en/article/2aaf0ccf-d7f8-8015-91e1-e557e20be6b3 (Process Report)
+
+***
+
+#### [DenisC96](https://github.com/DenisC96) - Hok Kan Cheung
+
+##### Issues
+
+1. https://github.com/niccokunzmann/open-web-calendar/issues/953
+
+##### Pull Requests
+
+1. https://github.com/niccokunzmann/open-web-calendar/pull/990
+
+##### Blog Posts
+
+1. https://dev.to/denisc96/continued-journey-on-open-source-projects-deprecate-python-39-5fi7
+
+***
+
