@@ -133,12 +133,12 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/HouZenKai/ShooterCarnival/pull/130
-1. https://github.com/example2/pull/2
+2. https://github.com/example2/pull/2
 
 ##### Blog Posts
 
-1. https://student.blog.com/release-0.3-pr-1
-1. https://student.blog.com/release-0.3-pr-2
+1. https://dev.to/kphero/continuing-with-shootercarnival-4b68
+2. https://student.blog.com/release-0.3-pr-2
 
 ***
 
