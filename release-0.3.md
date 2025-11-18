@@ -121,6 +121,27 @@ Add your information and links below:
 
 1. https://dev.to/jongwan93/debugging-windows-race-conditions-in-dagster-278b
 
+***
+
+#### [kphero](https://github.com/GitHubUserName) - Kyle Homen
+
+##### Issues
+
+* https://github.com/HouZenKai/ShooterCarnival/issues/14
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/HouZenKai/ShooterCarnival/pull/130
+1. https://github.com/example2/pull/2
+
+##### Blog Posts
+
+1. https://student.blog.com/release-0.3-pr-1
+1. https://student.blog.com/release-0.3-pr-2
+
+***
+
 
 
 
