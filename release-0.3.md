@@ -89,8 +89,6 @@ Add your information and links below:
 
 ***
 
-***
-
 #### [ElshadHu](https://github.com/ElshadHu) - Elshad Humbatli
 
 ##### Issues
@@ -105,6 +103,23 @@ Add your information and links below:
 1. https://github.com/archestra-ai/archestra/pull/1070
 
 ##### Blog Posts
+
+***
+
+#### [Steven Hur](https://github.com/Jongwan93) - Steven Hur
+
+##### Issues
+
+* https://github.com/dagster-io/dagster/issues/32817
+
+
+##### Pull Requests
+
+1. https://github.com/dagster-io/dagster/pull/32841
+
+##### Blog Posts
+
+1. https://dev.to/jongwan93/debugging-windows-race-conditions-in-dagster-278b
 
 
 
