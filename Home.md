@@ -26,6 +26,7 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 1. [[Release 0.1|release-0.1]]
 2. [[Release 0.2|release-0.2]]
 3. [[Release 0.3|release-0.3]]
+4. [[Release 0.4|release-0.4]]
 
 ## People
 
