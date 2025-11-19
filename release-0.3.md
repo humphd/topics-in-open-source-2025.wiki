@@ -95,12 +95,14 @@ Add your information and links below:
 
 * https://github.com/samui-build/samui-wallet/issues/427
 * https://github.com/archestra-ai/archestra/issues/1057
+* https://github.com/RobotWebTools/roslibjs/issues/889
 
 
 ##### Pull Requests
 
 1. https://github.com/samui-build/samui-wallet/pull/430
 1. https://github.com/archestra-ai/archestra/pull/1070
+1. https://github.com/RobotWebTools/roslibjs/pull/1103
 
 ##### Blog Posts
 
