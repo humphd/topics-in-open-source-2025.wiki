@@ -142,6 +142,22 @@ Add your information and links below:
 
 ***
 
+#### [OleksandraKordonets](https://github.com/[OleksandraKordonets](https://github.com/OleksandraKordonets)) - Oleksandra Kordonets
+
+##### Issues
+
+* https://github.com/typescript-eslint/typescript-eslint/issues/11758
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/typescript-eslint/typescript-eslint/pull/11767
+1. https://github.com/example2/pull/2
+
+##### Blog Posts
+
+1. https://student.blog.com/release-0.3-pr-1
+1. https://student.blog.com/release-0.3-pr-2
 
 
 
