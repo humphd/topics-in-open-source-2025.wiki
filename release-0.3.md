@@ -160,7 +160,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. https://student.blog.com/release-0.3-pr-1
+1. https://dev.to/oleksandrakordonets/my-open-source-contribution-working-on-typescript-eslint-gmd
 1. https://student.blog.com/release-0.3-pr-2
 
 
