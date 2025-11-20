@@ -78,14 +78,17 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/niccokunzmann/open-web-calendar/issues/953
+2. https://github.com/niccokunzmann/open-web-calendar/issues/983
 
 ##### Pull Requests
 
 1. https://github.com/niccokunzmann/open-web-calendar/pull/990
+2. https://github.com/niccokunzmann/open-web-calendar/pull/1018
 
 ##### Blog Posts
 
 1. https://dev.to/denisc96/continued-journey-on-open-source-projects-deprecate-python-39-5fi7
+2. https://dev.to/denisc96/contributing-to-optimization-in-open-source-project-2fap
 
 ***
 
