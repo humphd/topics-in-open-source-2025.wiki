@@ -166,5 +166,22 @@ Add your information and links below:
 1. https://dev.to/oleksandrakordonets/my-open-source-contribution-working-on-typescript-eslint-gmd
 1. https://student.blog.com/release-0.3-pr-2
 
+#### [RiverDave](https://github.com/RiverDave) - David Rivera
+
+##### Issues
+
+* https://github.com/issues/assigned?issue=llvm%7Cllvm-project%7C160386
+* https://github.com/llvm/clangir/issues/1465
+
+##### Pull Requests
+
+1. https://github.com/llvm/clangir/pull/1986
+1. https://github.com/llvm/clangir/pull/1997
+
+##### Blog Posts
+
+1. TBD
+1. TBD
+
 
 
