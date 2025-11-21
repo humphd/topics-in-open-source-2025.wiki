@@ -252,5 +252,22 @@ Add your information and links below:
 
 ***
 
+#### [CynthiaFotso](https://github.com/CynthiaFotso) - Cynthia Fotso
 
+##### Issues
+
+* https://github.com/hiero-ledger/hiero-sdk-python/issues/829
+* WIP
+
+##### Pull Requests
+
+1. https://github.com/hiero-ledger/hiero-sdk-python/pull/868
+2. WIP
+
+##### Blog Posts
+
+1. TBD
+1. TBD
+
+***
 
