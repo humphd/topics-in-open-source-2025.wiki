@@ -159,12 +159,12 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/typescript-eslint/typescript-eslint/pull/11767
-1. https://github.com/typescript-language-server/typescript-language-server/pull/1057
+2. https://github.com/typescript-language-server/typescript-language-server/pull/1057
 
 ##### Blog Posts
 
 1. https://dev.to/oleksandrakordonets/my-open-source-contribution-working-on-typescript-eslint-gmd
-1. https://student.blog.com/release-0.3-pr-2
+2. https://dev.to/oleksandrakordonets/my-open-source-contribution-adding-watch-event-support-to-typescript-language-server-3ed5
 
 ***
 
