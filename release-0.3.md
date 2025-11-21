@@ -247,8 +247,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBD
-1. TBD
+1. https://dev.to/slyang08/a-log-system-for-the-cli-tool-2ee2
+2. https://dev.to/slyang08/combine-retry-feature-and-logging-in-second-issue-3hc
 
 ***
 
