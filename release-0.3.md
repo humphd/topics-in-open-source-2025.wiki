@@ -230,4 +230,24 @@ Add your information and links below:
 
 ***
 
+#### [slyang08](https://github.com/slyang08) - Sheng-Lin Yang
+
+##### Issues
+
+* https://github.com/scinac/CLImanga/issues/14
+* https://github.com/scinac/CLImanga/issues/3
+
+##### Pull Requests
+
+1. https://github.com/scinac/CLImanga/pull/17
+2. https://github.com/scinac/CLImanga/pull/19
+
+##### Blog Posts
+
+1. TBD
+1. TBD
+
+***
+
+
 
