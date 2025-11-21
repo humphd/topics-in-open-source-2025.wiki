@@ -64,8 +64,13 @@ Add your information and links below:
 #### [BHChen24](https://github.com/BHChen24) - Baihua Chen
 
 ##### Issues
+1. https://github.com/OpsiMate/OpsiMate/issues/94
+2. https://github.com/OpsiMate/OpsiMate/issues/557
+3. https://github.com/OpsiMate/OpsiMate/issues/558 (Maybe; WIP)
 
 ##### Pull Requests
+1. https://github.com/OpsiMate/OpsiMate/pull/559
+2. https://github.com/OpsiMate/OpsiMate/pull/560
 
 ##### Blog Posts
 
