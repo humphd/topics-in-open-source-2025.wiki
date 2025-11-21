@@ -66,7 +66,7 @@ Add your information and links below:
 ##### Issues
 1. https://github.com/OpsiMate/OpsiMate/issues/94
 2. https://github.com/OpsiMate/OpsiMate/issues/557
-3. https://github.com/OpsiMate/OpsiMate/issues/558 (Maybe; WIP)
+3. https://github.com/OpsiMate/OpsiMate/issues/558
 
 ##### Pull Requests
 1. https://github.com/OpsiMate/OpsiMate/pull/559
