@@ -110,3 +110,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Your Release on the chosen Package Registry (URL)   |
 |---------------|-------------------------|-----------------------------------------------------|
+| Kyle Homen    | [Blog](URL)             | [Release](https://pypi.org/project/repository-context-packager/)   |
