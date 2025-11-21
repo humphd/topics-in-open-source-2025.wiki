@@ -190,5 +190,23 @@ Add your information and links below:
 1. TBD
 1. TBD
 
+***
+
+#### [Karthika Krishnan](https://github.com/kkrishnan10/ContextWeaver) - Karthika Krishnan
+
+##### Issues
+
+* https://github.com/niccokunzmann/open-web-calendar/issues/940
+* https://github.com/niccokunzmann/open-web-calendar/issues/946
+
+##### Pull Requests
+
+1. https://github.com/niccokunzmann/open-web-calendar/pull/1022
+1. https://github.com/niccokunzmann/open-web-calendar/pull/1021
+
+##### Blog Posts
+
+1. TBD
+1. TBD
 
 
