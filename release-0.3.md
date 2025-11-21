@@ -124,15 +124,18 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/dagster-io/dagster/issues/32817
+* https://github.com/numpy/numpy/issues/30272#issuecomment-3561588283
 
 
 ##### Pull Requests
 
 1. https://github.com/dagster-io/dagster/pull/32841
+2. https://github.com/numpy/numpy/pull/30277
 
 ##### Blog Posts
 
 1. https://dev.to/jongwan93/debugging-windows-race-conditions-in-dagster-278b
+2. TBD
 
 ***
 
