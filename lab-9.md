@@ -114,3 +114,4 @@ When you have completed all the requirements above, please add your details to t
 | Karthika Krishnan    | [Blog](URL)             | [Release](https://test.pypi.org/project/contextweaver/)   |
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/release-my-cli-tool-on-npm-3laa) | [Release](https://www.npmjs.com/package/repo-snapshot?activeTab=readme) |
 | Steven Hur | [Blog](https://dev.to/jongwan93/my-first-python-package-release-on-pypi-repo-code-packager-9c0) | [Release](https://pypi.org/project/Repo-Code-Packager/) |
+| Cynthia Fotso | [Blog](WIP) | [Release](https://www.npmjs.com/package/repo-context-packager)
