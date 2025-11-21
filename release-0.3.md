@@ -139,17 +139,19 @@ Add your information and links below:
 
 ***
 
-#### [kphero](https://github.com/GitHubUserName) - Kyle Homen
+#### [kphero](https://github.com/kphero) - Kyle Homen
 
 ##### Issues
 
 * https://github.com/HouZenKai/ShooterCarnival/issues/14
-* https://github.com/example2/issues/2
+* https://github.com/endlessm/threadbare/issues/1479
+* https://github.com/endlessm/threadbare/issues/1030
 
 ##### Pull Requests
 
 1. https://github.com/HouZenKai/ShooterCarnival/pull/130
-2. https://github.com/example2/pull/2
+2. https://github.com/endlessm/threadbare/pull/1651
+3. https://github.com/endlessm/threadbare/pull/1670
 
 ##### Blog Posts
 
