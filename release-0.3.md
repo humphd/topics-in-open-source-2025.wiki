@@ -210,4 +210,24 @@ Add your information and links below:
 1. TBD
 1. TBD
 
+***
+
+#### [whyang9701](https://github.com/whyang9701) - Wen-Hao Yang
+
+##### Issues
+
+* https://github.com/denoland/deno/issues/30334
+
+##### Pull Requests
+
+1. https://github.com/denoland/deno/pull/31337
+
+
+##### Blog Posts
+
+1. TBD
+1. TBD
+
+***
+
 
