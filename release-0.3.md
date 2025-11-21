@@ -135,7 +135,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/jongwan93/debugging-windows-race-conditions-in-dagster-278b
-2. TBD
+2. https://dev.to/jongwan93/how-i-fixed-a-confusing-bug-in-numpy-1gkj
 
 ***
 
