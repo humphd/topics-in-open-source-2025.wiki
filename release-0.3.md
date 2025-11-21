@@ -71,6 +71,7 @@ Add your information and links below:
 ##### Pull Requests
 1. https://github.com/OpsiMate/OpsiMate/pull/559
 2. https://github.com/OpsiMate/OpsiMate/pull/560
+3. https://github.com/OpsiMate/OpsiMate/pull/561
 
 ##### Blog Posts
 
