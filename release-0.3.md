@@ -215,7 +215,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/kkrishnan10/release-03-fixing-all-day-events-displaying-as-two-days-1k9p
-2. TBD
+2. https://dev.to/kkrishnan10/release-03-normalizing-unicode-for-event-text-5e9p
 
 ***
 
