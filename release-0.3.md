@@ -273,3 +273,19 @@ Add your information and links below:
 
 ***
 
+#### [AubreyDDD](https://github.com/AubreyDDD) - Aubrey Du
+
+##### Issues
+
+* https://github.com/hiero-ledger/hiero-sdk-python/issues/778
+* https://github.com/hiero-ledger/hiero-sdk-python/issues/815
+
+##### Pull Requests
+
+1. https://github.com/hiero-ledger/hiero-sdk-python/pull/812
+1. https://github.com/example2/pull/2
+
+##### Blog Posts
+
+1. https://student.blog.com/release-0.3-pr-1
+1. https://student.blog.com/release-0.3-pr-2
