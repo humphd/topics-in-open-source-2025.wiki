@@ -117,3 +117,4 @@ When you have completed all the requirements above, please add your details to t
 | Cynthia Fotso | [Blog](WIP) | [Release](https://www.npmjs.com/package/repo-context-packager)
 | Aubrey Du| [Blog](https://dev.to/aubreyddd/releasing-repository-context-packager-to-npm-507k)| [Release](https://www.npmjs.com/package/repository-context-packager)|
 | Abdulgafar Tajudeen | [Blog](https://dev.to/tajudeen_abdulgafar_e0363/publish-the-repo-context-packager-13mp)| [Release](https://www.npmjs.com/package/@tajudeen/repo-context-packager)|
+| Baihua Chen | [Blog](https://www.parkerchenca.com/en/article/2b2f0ccf-d7f8-80f8-8d6a-deb650614860)| [Release](https://pkg.go.dev/github.com/BHChen24/repo2context)|
