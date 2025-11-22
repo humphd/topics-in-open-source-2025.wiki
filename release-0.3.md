@@ -266,12 +266,12 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/hiero-ledger/hiero-sdk-python/pull/868
-2. WIP
+2. https://github.com/hiero-ledger/hiero-sdk-python/pull/870
 
 ##### Blog Posts
 
 1. https://dev.to/cynthia_f/continuous-contribution-for-hiero-sdk-python-release-03-6bk
-2. TBD
+2. https://dev.to/cynthia_f/understanding-the-transaction-lifecycle-a-deep-dive-into-hedera-sdk-documentation-lnj
 
 ***
 
