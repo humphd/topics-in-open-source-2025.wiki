@@ -116,3 +116,4 @@ When you have completed all the requirements above, please add your details to t
 | Steven Hur | [Blog](https://dev.to/jongwan93/my-first-python-package-release-on-pypi-repo-code-packager-9c0) | [Release](https://pypi.org/project/Repo-Code-Packager/) |
 | Cynthia Fotso | [Blog](WIP) | [Release](https://www.npmjs.com/package/repo-context-packager)
 | Aubrey Du| [Blog](https://dev.to/aubreyddd/releasing-repository-context-packager-to-npm-507k)| [Release](https://www.npmjs.com/package/repository-context-packager)|
+| Abdulgafar Tajudeen | [Blog](https://dev.to/tajudeen_abdulgafar_e0363/publish-the-repo-context-packager-13mp)| [Release](https://www.npmjs.com/package/@tajudeen/repo-context-packager)|
