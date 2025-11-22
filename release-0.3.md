@@ -296,7 +296,7 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/TemaDeveloper/library_proj/issues/14
-* WIP
+* https://github.com/typescript-eslint/typescript-eslint/issues/11771
 
 ##### Pull Requests
 
