@@ -111,7 +111,7 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Your Release on the chosen Package Registry (URL)   |
 |---------------|-------------------------|-----------------------------------------------------|
 | Kyle Homen    | [Blog](https://dev.to/kphero/osd600-lab-9-38ba)             | [Release](https://pypi.org/project/repository-context-packager/)   |
-| Karthika Krishnan    | [Blog](URL)             | [Release](https://test.pypi.org/project/contextweaver/)   |
+| Karthika Krishnan    | [Blog](https://dev.to/kkrishnan10/packaging-and-releasing-contextweaver-for-lab-9-2e4n)             | [Release](https://test.pypi.org/project/contextweaver/)   |
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/release-my-cli-tool-on-npm-3laa) | [Release](https://www.npmjs.com/package/repo-snapshot?activeTab=readme) |
 | Steven Hur | [Blog](https://dev.to/jongwan93/my-first-python-package-release-on-pypi-repo-code-packager-9c0) | [Release](https://pypi.org/project/Repo-Code-Packager/) |
 | Cynthia Fotso | [Blog](WIP) | [Release](https://www.npmjs.com/package/repo-context-packager)
