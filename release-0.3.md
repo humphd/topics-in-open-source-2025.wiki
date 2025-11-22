@@ -210,12 +210,12 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/niccokunzmann/open-web-calendar/pull/1022
-1. https://github.com/niccokunzmann/open-web-calendar/pull/1021
+2. https://github.com/niccokunzmann/open-web-calendar/pull/1021
 
 ##### Blog Posts
 
-1. TBD
-1. TBD
+1. https://dev.to/kkrishnan10/release-03-fixing-all-day-events-displaying-as-two-days-1k9p
+2. TBD
 
 ***
 
