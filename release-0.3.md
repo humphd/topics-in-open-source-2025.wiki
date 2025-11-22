@@ -76,6 +76,8 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://www.parkerchenca.com/en/article/2aaf0ccf-d7f8-8015-91e1-e557e20be6b3 (Process Report)
+2. https://www.parkerchenca.com/en/article/2b2f0ccf-d7f8-8093-a4c6-d68d2bcaf4e6 (First PR)
+3. https://www.parkerchenca.com/en/article/2b2f0ccf-d7f8-80b6-b19d-d3e379d6f267 (Second & Third PR)
 
 ***
 
