@@ -259,7 +259,7 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/hiero-ledger/hiero-sdk-python/issues/829
-* WIP
+* https://github.com/hiero-ledger/hiero-sdk-python/issues/864
 
 ##### Pull Requests
 
@@ -268,8 +268,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBD
-1. TBD
+1. https://dev.to/cynthia_f/continuous-contribution-for-hiero-sdk-python-release-03-6bk
+2. TBD
 
 ***
 
