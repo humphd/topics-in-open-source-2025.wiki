@@ -121,3 +121,4 @@ When you have completed all the requirements above, please add your details to t
 | Hitesh Sachdeva | [Blog](https://dev.to/hsachdeva9/releasing-share-my-repo-a-journey-from-local-code-to-pypi-412p)| [Release](https://pypi.org/project/share-my-repo)|
 | Oleksandra Kordonets | [Blog](https://dev.to/oleksandrakordonets/my-first-software-release-repo-context-packager-dn0)| [Release](https://github.com/OleksandraKordonets/Repository-Context-Packager/releases/tag/v1.0.0)|
 | Elshad Humbatli | [Blog](https://dev.to/elsad_humbetli_0971c995ce/first-release-to-my-cli-tool-1ope) | [Release](https://github.com/ElshadHu/RepositoryContextPackager/releases/tag/v1.0.0)
+| Wen-Hao Yang | [Blog](https://dev.to/whyang9701/100-published-my-repo-extraction-tool-is-on-npm-now-2fbk) | [Release](https://www.npmjs.com/package/@whyang9701/repopal)
