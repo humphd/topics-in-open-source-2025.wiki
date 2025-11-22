@@ -156,7 +156,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/kphero/continuing-with-shootercarnival-4b68
-2. https://student.blog.com/release-0.3-pr-2
+2. https://dev.to/kphero/contributing-to-threadbare-470n
 
 ***
 
