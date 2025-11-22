@@ -289,5 +289,23 @@ Add your information and links below:
 
 ##### Blog Posts
 
+***
+
+#### [Abdulgafar](https://github.com/Abdulgafar4) - Abdulgafar Tajudeen
+
+##### Issues
+
+* https://github.com/TemaDeveloper/library_proj/issues/14
+* WIP
+
+##### Pull Requests
+
+1. https://github.com/TemaDeveloper/library_proj/pull/21
+2. WIP
+
+##### Blog Posts
+* https://dev.to/tajudeen_abdulgafar_e0363/implementing-authentication-middleware-in-nextjs-with-i18n-support-3iom
+* TODO
+
 1. https://student.blog.com/release-0.3-pr-1
 1. https://student.blog.com/release-0.3-pr-2
