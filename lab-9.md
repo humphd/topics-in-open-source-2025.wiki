@@ -114,7 +114,7 @@ When you have completed all the requirements above, please add your details to t
 | Karthika Krishnan    | [Blog](https://dev.to/kkrishnan10/packaging-and-releasing-contextweaver-for-lab-9-2e4n)             | [Release](https://test.pypi.org/project/contextweaver/)   |
 | Sheng-Lin Yang | [Blog](https://dev.to/slyang08/release-my-cli-tool-on-npm-3laa) | [Release](https://www.npmjs.com/package/repo-snapshot?activeTab=readme) |
 | Steven Hur | [Blog](https://dev.to/jongwan93/my-first-python-package-release-on-pypi-repo-code-packager-9c0) | [Release](https://pypi.org/project/Repo-Code-Packager/) |
-| Cynthia Fotso | [Blog](WIP) | [Release](https://www.npmjs.com/package/repo-context-packager)
+| Cynthia Fotso | [Blog](https://dev.to/cynthia_f/releasing-my-first-open-source-cli-tool-lessons-from-publishing-repository-context-packager-2ef0) | [Release](https://www.npmjs.com/package/repo-context-packager)
 | Aubrey Du| [Blog](https://dev.to/aubreyddd/releasing-repository-context-packager-to-npm-507k)| [Release](https://www.npmjs.com/package/repository-context-packager)|
 | Abdulgafar Tajudeen | [Blog](https://dev.to/tajudeen_abdulgafar_e0363/publish-the-repo-context-packager-13mp)| [Release](https://www.npmjs.com/package/@tajudeen/repo-context-packager)|
 | Baihua Chen | [Blog](https://www.parkerchenca.com/en/article/2b2f0ccf-d7f8-80f8-8d6a-deb650614860)| [Release](https://pkg.go.dev/github.com/BHChen24/repo2context)|
