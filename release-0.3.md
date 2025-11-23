@@ -119,6 +119,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
+1. https://dev.to/elsad_humbetli_0971c995ce/open-source-my-path-to-better-code-369j
+
 ***
 
 #### [Steven Hur](https://github.com/Jongwan93) - Steven Hur
