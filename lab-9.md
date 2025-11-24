@@ -124,3 +124,4 @@ When you have completed all the requirements above, please add your details to t
 | Wen-Hao Yang | [Blog](https://dev.to/whyang9701/100-published-my-repo-extraction-tool-is-on-npm-now-2fbk) | [Release](https://www.npmjs.com/package/@whyang9701/repopal)
 | David Rivera | [Blog](https://dev.to/david_rivera_8d845b35931e/osd600-release-03-4p46) | [Release](https://crates.io/crates/rusty-repo-context-manager)
 | Hok Kan Cheung | [Blog](https://dev.to/denisc96/packaging-my-open-source-project-release-100-5h7e) | [Release](https://pypi.org/project/repo-context-packager/1.0.0/)
+| Abhinav | [Blog](url) | [Release](https://packaging.python.org/en/latest/tutorials/packaging-projects/)
