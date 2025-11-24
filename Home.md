@@ -17,7 +17,7 @@ You are welcome to edit or improve anything in the wiki.  Please respect other s
 9. [[Week 9|week-09]] - Automated Testing
 10. [[Week 10|week-10]] - CI/CD, Reproducible Dev Environments
 11. [[Week 11|week-11]] - Automating Releases
-12. Week 12 - Git Bisect
+12. [[Week 12|week12]] - Git Bisect
 13. Week 14 - Code Review
 14. Week 14 - Course Conclusion
 
