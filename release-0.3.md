@@ -197,7 +197,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. TBD
+1. [Blog Post](https://dev.to/david_rivera_8d845b35931e/update-more-cir-prs-and-release-03-1lne)
 1. TBD
 
 ***
