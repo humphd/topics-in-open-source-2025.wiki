@@ -120,6 +120,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/elsad_humbetli_0971c995ce/open-source-my-path-to-better-code-369j
+1. https://dev.to/elsad_humbetli_0971c995ce/contributing-to-roslibjs-from-defeat-to-merged-pr-4edo
 
 ***
 
