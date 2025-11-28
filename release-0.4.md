@@ -75,7 +75,7 @@ Add your information and links below:
 
 ***
 
-#### [GitHubUserName](https://github.com/GitHubUserName) - Student Name
+#### [jongwan93](https://github.com/jongwan93) - Steven Hur
 
 ##### Issues
 
