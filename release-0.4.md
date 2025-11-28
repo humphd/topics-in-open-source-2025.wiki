@@ -74,3 +74,18 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [GitHubUserName](https://github.com/GitHubUserName) - Student Name
+
+##### Issues
+
+##### Pull Requests
+
+##### Blog Posts
+
+1. Planning: https://dev.to/jongwan93/stepping-out-of-the-comfort-zone-plan-for-the-final-stretch-3h18
+1. Progress:
+1. Release:
+
+***
+
