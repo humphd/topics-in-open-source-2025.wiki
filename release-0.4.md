@@ -93,9 +93,10 @@ Add your information and links below:
 
 ##### Issues
 
-* https://github.com/example/issues/1
-* https://github.com/example2/issues/2
-* https://github.com/example2/issues/2
+* https://github.com/Abdulgafar4/repo-context-packager/issues/20
+* https://github.com/Abdulgafar4/repo-context-packager/issues/21
+* https://github.com/Abdulgafar4/repo-context-packager/issues/22
+* https://github.com/Abdulgafar4/repo-context-packager/issues/23
 
 ##### Pull Requests
 
