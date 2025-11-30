@@ -89,3 +89,24 @@ Add your information and links below:
 
 ***
 
+#### [Abdulgafar4](https://github.com/Abdulgafar4) - Abdulgafar Tajudeen
+
+##### Issues
+
+* https://github.com/example/issues/1
+* https://github.com/example2/issues/2
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
+1. https://github.com/example2/pull/3
+
+##### Blog Posts
+
+1. Planning: https://dev.to/tajudeen_abdulgafar_e0363/taking-repo-context-packager-to-the-next-level-3fe8
+1. Progress: https://student.blog.com/0.4-progress
+1. Release: https://student.blog.com/0.4-release
+
+***
