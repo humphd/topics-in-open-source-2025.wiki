@@ -111,3 +111,17 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [BHChen24](https://github.com/BHChen24) - Baihua Chen
+
+##### Issues
+
+##### Pull Requests
+
+##### Blog Posts
+
+1. Planning: https://www.parkerchenca.com/en/article/2bcf0ccf-d7f8-809c-8869-ffa11d65cc70
+1. Progress:
+1. Release:
+
+***
