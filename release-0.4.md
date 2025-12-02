@@ -78,8 +78,10 @@ Add your information and links below:
 #### [jongwan93](https://github.com/jongwan93) - Steven Hur
 
 ##### Issues
+* https://github.com/dagster-io/dagster/issues/32936
 
 ##### Pull Requests
+1. https://github.com/dagster-io/dagster/pull/32946
 
 ##### Blog Posts
 
