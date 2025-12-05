@@ -84,7 +84,7 @@ Add your information and links below:
 * https://github.com/dagster-io/dagster/issues/32644?reload=1
 
 ##### Pull Requests
-1. https://github.com/dagster-io/dagster/pull/32946
+1. https://github.com/dagster-io/dagster/pull/32948
 2. https://github.com/dagster-io/dagster/pull/32953
 
 ##### Blog Posts
