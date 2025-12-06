@@ -328,3 +328,6 @@ Add your information and links below:
 2. https://github.com/kestra-io/kestra/pull/13277
 
 ##### Blog Posts
+
+1. https://dev.to/hsachdeva9/fixing-canvas-export-flicker-in-kaoto-my-open-source-journey-27bg
+2. https://dev.to/hsachdeva9/when-a-bug-isnt-actually-a-bug-my-kestra-contribution-story-4nc8
