@@ -313,3 +313,18 @@ Add your information and links below:
 
 1. https://student.blog.com/release-0.3-pr-1
 1. https://student.blog.com/release-0.3-pr-2
+
+***
+
+#### [hsachdeva9](https://github.com/hsachdeva9) - Hitesh Sachdeva
+
+##### Issues
+
+* https://github.com/KaotoIO/kaoto/issues/2750
+* https://github.com/kestra-io/kestra/issues/13101
+##### Pull Requests
+
+1. https://github.com/KaotoIO/kaoto/pull/2766
+2. https://github.com/kestra-io/kestra/pull/13277
+
+##### Blog Posts
