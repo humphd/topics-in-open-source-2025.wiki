@@ -154,3 +154,21 @@ Add your information and links below:
 3. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [DenisC96](https://github.com/DenisC96) - Hok Kan Cheung
+
+##### Issues
+
+1. 
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/denisc96/contributing-to-larger-open-source-project-scrapy-g84
+1. Progress: 
+1. Release: 
+
+***
