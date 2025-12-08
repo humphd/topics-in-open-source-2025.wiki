@@ -172,3 +172,19 @@ Add your information and links below:
 1. Release: 
 
 ***
+
+#### [RiverDave](https://github.com/RiverDave) - David Rivera
+
+##### Issues
+
+1. N/A
+
+##### Pull Requests
+
+1. https://github.com/llvm/clangir/pull/2041
+
+##### Blog Posts
+
+1. Planning: https://dev.to/david_rivera_8d845b35931e/osd-final-week-my-last-set-of-contributions-in-the-course-8ac
+1. Progress: 
+1. Release: 
