@@ -122,8 +122,10 @@ Add your information and links below:
 #### [BHChen24](https://github.com/BHChen24) - Baihua Chen
 
 ##### Issues
+1. https://github.com/actualbudget/actual/issues/6290
 
 ##### Pull Requests
+1. https://github.com/actualbudget/actual/pull/6331
 
 ##### Blog Posts
 
