@@ -188,3 +188,20 @@ Add your information and links below:
 1. Planning: https://dev.to/david_rivera_8d845b35931e/osd-final-week-my-last-set-of-contributions-in-the-course-8ac
 1. Progress: 
 1. Release: 
+
+#### [kphero](https://github.com/kphero) - Karthika Krishnan
+
+##### Issues
+
+
+##### Pull Requests
+
+1. 
+2. 
+3. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/kkrishnan10/release-04-planning-40be
+2. Progress: 
+3. Release: 
