@@ -205,3 +205,16 @@ Add your information and links below:
 1. Planning: https://dev.to/kkrishnan10/release-04-planning-40be
 2. Progress: 
 3. Release: 
+
+#### [ElshadHu](https://github.com/ElshadHu) - Elshad Humbatli
+
+##### Issues
+
+1. https://github.com/tableau/tableau-mcp/issues/168
+2. https://github.com/streamplace/streamplace/issues/765
+
+##### Pull Requests
+
+1. https://github.com/tableau/tableau-mcp/pull/175
+2. https://github.com/streamplace/streamplace/pull/768
+
