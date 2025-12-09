@@ -191,7 +191,7 @@ Add your information and links below:
 1. Progress: 
 1. Release: 
 
-#### [kphero](https://github.com/kphero) - Karthika Krishnan
+#### [kkrishnan10](https://github.com/kkrishnan10) - Karthika Krishnan
 
 ##### Issues
 
