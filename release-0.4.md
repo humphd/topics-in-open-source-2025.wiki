@@ -191,6 +191,8 @@ Add your information and links below:
 1. Progress: 
 1. Release: 
 
+***
+
 #### [kkrishnan10](https://github.com/kkrishnan10) - Karthika Krishnan
 
 ##### Issues
@@ -209,6 +211,8 @@ Add your information and links below:
 2. Progress: https://dev.to/kkrishnan10/release-04-progress-2cbk
 3. Release: 
 
+***
+
 #### [ElshadHu](https://github.com/ElshadHu) - Elshad Humbatli
 
 ##### Issues
@@ -220,4 +224,6 @@ Add your information and links below:
 
 1. https://github.com/tableau/tableau-mcp/pull/175
 2. https://github.com/streamplace/streamplace/pull/768
+
+***
 
