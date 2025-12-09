@@ -206,7 +206,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/kkrishnan10/release-04-planning-40be
-2. Progress: 
+2. Progress: https://dev.to/kkrishnan10/release-04-progress-2cbk
 3. Release: 
 
 #### [ElshadHu](https://github.com/ElshadHu) - Elshad Humbatli
