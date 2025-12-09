@@ -195,6 +195,7 @@ Add your information and links below:
 
 ##### Issues
 
+1. https://github.com/kkrishnan10/open-web-calendar/issues/1
 
 ##### Pull Requests
 
