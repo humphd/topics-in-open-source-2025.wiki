@@ -152,7 +152,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/kphero/project-plan-for-osd-release-04-2i83
-2. Progress: https://student.blog.com/0.4-progress
+2. Progress: https://dev.to/kphero/release-04-update-54mn
 3. Release: https://student.blog.com/0.4-release
 
 ***
