@@ -243,6 +243,6 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: https://student.blog.com/0.4-planning
+1. Planning: https://dev.to/oleksandrakordonets/planning-my-next-open-source-contributions-17pn
 1. Progress: https://student.blog.com/0.4-progress
 1. Release: https://student.blog.com/0.4-release
