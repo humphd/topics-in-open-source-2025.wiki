@@ -161,16 +161,16 @@ Add your information and links below:
 
 ##### Issues
 
-1. 
+1. https://github.com/scrapy/scrapy/issues/7141
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/scrapy/scrapy/pull/7173
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/denisc96/contributing-to-larger-open-source-project-scrapy-g84
-1. Progress: 
+1. Progress: https://dev.to/denisc96/progress-updates-on-contribution-to-scrapy-21mb
 1. Release: 
 
 ***
