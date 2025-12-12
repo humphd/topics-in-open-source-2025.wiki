@@ -126,6 +126,7 @@ Add your information and links below:
 
 ##### Pull Requests
 1. https://github.com/actualbudget/actual/pull/6331
+2. https://github.com/OpsiMate/OpsiMate/pull/561#issuecomment-3583405879 (Previous one, have some progress)
 
 ##### Blog Posts
 
