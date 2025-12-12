@@ -201,14 +201,14 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/niccokunzmann/open-web-calendar/pull/1036
-2. 
-3. 
+2. https://github.com/niccokunzmann/open-web-calendar/pull/1036
+3. https://github.com/niccokunzmann/open-web-calendar/pull/1036
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/kkrishnan10/release-04-planning-40be
 2. Progress: https://dev.to/kkrishnan10/release-04-progress-2cbk
-3. Release: 
+3. Release: https://dev.to/kkrishnan10/release-04-36dh
 
 ***
 
