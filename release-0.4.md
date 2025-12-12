@@ -317,5 +317,5 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/aubreyddd/planning-my-final-open-source-contribution-2j85
-1. Progress: 
-1. Release: 
+1. Progress: https://dev.to/aubreyddd/progress-update-to-release-04-ikl
+1. Release: https://dev.to/aubreyddd/shipping-meaningful-open-source-work-3p3o
