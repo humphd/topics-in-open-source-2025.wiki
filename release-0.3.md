@@ -232,12 +232,13 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/denoland/deno/pull/31337
+2. https://github.com/denoland/deno/pull/31582
 
 
 ##### Blog Posts
 
 1. https://dev.to/whyang9701/deno-cli-not-parsing-options-after-target-files-4k5e
-1. TBD
+1. https://dev.to/whyang9701/enhance-denowatchfs-1lo6
 
 ***
 
