@@ -299,3 +299,23 @@ Add your information and links below:
 1. Planning: 
 2. Progress: 
 3. Release: 
+
+***
+
+#### [AubreyDDD](https://github.com/AubreyDDD) - Aubrey Du
+
+##### Issues
+
+* https://github.com/hiero-ledger/hiero-sdk-python/issues/1015
+* https://github.com/hiero-ledger/hiero-sdk-python/issues/815
+
+##### Pull Requests
+
+1. https://github.com/hiero-ledger/hiero-sdk-python/pull/1051
+2. https://github.com/hiero-ledger/hiero-sdk-python/pull/1044
+
+##### Blog Posts
+
+1. Planning: https://dev.to/aubreyddd/planning-my-final-open-source-contribution-2j85
+1. Progress: 
+1. Release: 
