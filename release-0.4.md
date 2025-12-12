@@ -92,7 +92,7 @@ Add your information and links below:
 1. Planning: https://dev.to/jongwan93/stepping-out-of-the-comfort-zone-plan-for-the-final-stretch-3h18
              https://dev.to/jongwan93/deepening-my-roots-in-the-data-ecosystem-choosing-depth-over-breadth-322
 1. Progress: https://dev.to/jongwan93/continuous-journey-through-dagster-bugs-and-testing-4d5b
-1. Release:
+1. Release: https://dev.to/jongwan93/escaping-localhost-3kc
 
 ***
 
