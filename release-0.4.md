@@ -163,6 +163,8 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/scrapy/scrapy/issues/7141
+1. https://github.com/scrapy/scrapy/issues/7166
+1. https://github.com/scrapy/scrapy/issues/6718?issue=scrapy%7Cscrapy%7C7149
 
 ##### Pull Requests
 
