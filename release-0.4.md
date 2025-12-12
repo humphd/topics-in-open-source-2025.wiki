@@ -141,20 +141,16 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/bitbrain/pandora/issues/146
-* https://github.com/example2/issues/2
-* https://github.com/example2/issues/2
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
-2. https://github.com/example2/pull/2
-3. https://github.com/example2/pull/3
+1. https://github.com/bitbrain/pandora/pull/231
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/kphero/project-plan-for-osd-release-04-2i83
 2. Progress: https://dev.to/kphero/release-04-update-54mn
-3. Release: https://student.blog.com/0.4-release
+3. Release: 
 
 ***
 
