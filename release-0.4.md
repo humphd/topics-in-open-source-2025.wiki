@@ -285,3 +285,21 @@ Add your information and links below:
 1. Planning: 
 2. Progress: 
 3. Release: 
+
+***
+
+#### [whyang9701](https://github.com/whyang9701) - Wen-Hao Yang
+
+##### Issues
+
+* https://github.com/denoland/deno/issues/30912
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: 
+2. Progress: 
+3. Release: 
