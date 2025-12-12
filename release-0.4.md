@@ -150,7 +150,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/kphero/project-plan-for-osd-release-04-2i83
 2. Progress: https://dev.to/kphero/release-04-update-54mn
-3. Release: 
+3. Release: https://dev.to/kphero/release-04-results-40fd
 
 ***
 
