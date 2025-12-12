@@ -265,3 +265,21 @@ Add your information and links below:
 1. Planning: https://dev.to/hsachdeva9/release-04-contributing-a-new-feature-to-opencti-a-cyber-threat-intelligence-platform-14o1
 1. Progress: https://dev.to/hsachdeva9/-release-04-week-2-fixing-a-windows-bug-in-nextcloud-desktop-client-28f7
 1. Release: https://student.blog.com/0.4-release
+
+***
+
+#### [slyang08](https://github.com/slyang08) - Sheng-Lin Yang
+
+##### Issues
+
+* https://github.com/maximhq/bifrost/issues/831
+
+##### Pull Requests
+
+1. https://github.com/maximhq/bifrost/pull/992
+
+##### Blog Posts
+
+1. Planning: 
+2. Progress: 
+3. Release: 
