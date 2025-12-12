@@ -262,7 +262,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/hsachdeva9/release-04-contributing-a-new-feature-to-opencti-a-cyber-threat-intelligence-platform-14o1
 1. Progress: https://dev.to/hsachdeva9/-release-04-week-2-fixing-a-windows-bug-in-nextcloud-desktop-client-28f7
-1. Release: https://student.blog.com/0.4-release
+1. Release: https://dev.to/hsachdeva9/release-04-final-reflecting-on-my-open-source-contributions-for-release-04-1g3e
 
 ***
 
