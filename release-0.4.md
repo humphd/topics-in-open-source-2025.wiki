@@ -132,7 +132,7 @@ Add your information and links below:
 
 1. Planning: https://www.parkerchenca.com/en/article/2bcf0ccf-d7f8-809c-8869-ffa11d65cc70
 1. Progress: https://www.parkerchenca.com/en/article/2c4f0ccf-d7f8-809d-86c9-fb139532e28b
-1. Release:
+1. Release: https://www.parkerchenca.com/en/article/2c4f0ccf-d7f8-801e-8f06-d5bef5511bb5
 
 ***
 
