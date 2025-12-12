@@ -232,14 +232,12 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/typescript-eslint/typescript-eslint/issues/11801
-* https://github.com/example2/issues/2
-* https://github.com/example2/issues/2
+* https://github.com/publicodes/language-server/issues/24
 
 ##### Pull Requests
 
 1. https://github.com/typescript-eslint/typescript-eslint/pull/11834
-1. https://github.com/example2/pull/2
-1. https://github.com/example2/pull/3
+2. https://github.com/publicodes/language-server/pull/32
 
 ##### Blog Posts
 
