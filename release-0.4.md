@@ -201,8 +201,8 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/niccokunzmann/open-web-calendar/pull/1036
-2. https://github.com/niccokunzmann/open-web-calendar/pull/1036
-3. https://github.com/niccokunzmann/open-web-calendar/pull/1036
+2. https://github.com/niccokunzmann/open-web-calendar/pull/136
+3. https://github.com/niccokunzmann/open-web-calendar/pull/16
 
 ##### Blog Posts
 
