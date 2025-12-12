@@ -244,3 +244,23 @@ Add your information and links below:
 1. Planning: https://dev.to/oleksandrakordonets/planning-my-next-open-source-contributions-17pn
 1. Progress: https://dev.to/oleksandrakordonets/catching-nested-any-in-typescript-eslint-3gc0
 1. Release: https://student.blog.com/0.4-release
+
+***
+
+#### [hsachdeva9](https://github.com/hsachdeva9) - Hitesh Sachdeva
+
+##### Issues
+
+* https://github.com/OpenCTI-Platform/opencti/issues/13594
+* https://github.com/nextcloud/desktop/issues/9197
+
+##### Pull Requests
+
+1. https://github.com/OpenCTI-Platform/opencti/pull/13608
+2. https://github.com/nextcloud/desktop/pull/9235
+
+##### Blog Posts
+
+1. Planning: https://dev.to/hsachdeva9/release-04-contributing-a-new-feature-to-opencti-a-cyber-threat-intelligence-platform-14o1
+1. Progress: https://dev.to/hsachdeva9/-release-04-week-2-fixing-a-windows-bug-in-nextcloud-desktop-client-28f7
+1. Release: https://student.blog.com/0.4-release
