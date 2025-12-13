@@ -226,6 +226,7 @@ Add your information and links below:
 
 ##### Blog Posts
 1. Planning: https://dev.to/elsad_humbetli_0971c995ce/release-04-my-plan-for-contributions-to-open-source-127i
+1. Progress: https://dev.to/elsad_humbetli_0971c995ce/contributing-to-tableau-mcp-1732
 
 ***
 
