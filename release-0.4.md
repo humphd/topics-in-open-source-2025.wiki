@@ -278,9 +278,9 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: 
-2. Progress: 
-3. Release: 
+1. Planning: https://dev.to/slyang08/planning-to-solve-a-new-larger-project-1m0g
+2. Progress: https://dev.to/slyang08/progressing-in-bifrost-project-862
+3. Release: https://dev.to/slyang08/release-my-pr-for-the-project-bifrost-3pj8
 
 ***
 
