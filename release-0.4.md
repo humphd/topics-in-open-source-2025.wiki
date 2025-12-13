@@ -242,7 +242,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/oleksandrakordonets/planning-my-next-open-source-contributions-17pn
 1. Progress: https://dev.to/oleksandrakordonets/catching-nested-any-in-typescript-eslint-3gc0
-1. Release: https://student.blog.com/0.4-release
+1. Release: https://dev.to/oleksandrakordonets/making-typescript-tools-safer-and-smarter-4pgk
 
 ***
 
