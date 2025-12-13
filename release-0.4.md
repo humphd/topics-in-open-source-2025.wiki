@@ -224,6 +224,9 @@ Add your information and links below:
 1. https://github.com/tableau/tableau-mcp/pull/175
 2. https://github.com/streamplace/streamplace/pull/768
 
+##### Blog Posts
+1. Planning: https://dev.to/elsad_humbetli_0971c995ce/release-04-my-plan-for-contributions-to-open-source-127i
+
 ***
 
 #### [OleksandraKordonets](https://github.com/OleksandraKordonets) - Oleksandra Kordonets
