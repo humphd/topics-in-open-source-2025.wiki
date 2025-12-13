@@ -296,7 +296,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: 
+1. Planning: https://dev.to/whyang9701/the-difference-of-deno-and-node-handle-signals-in-watch-mode-kcm
 2. Progress: 
 3. Release: 
 
