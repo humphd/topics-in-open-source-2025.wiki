@@ -304,7 +304,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/whyang9701/the-difference-of-deno-and-node-handle-signals-in-watch-mode-kcm
 2. Progress: https://dev.to/whyang9701/progress-update-of-deno-watch-mode-issue-464e
-3. Release: 
+3. Release: https://dev.to/whyang9701/my-solution-of-deno-watch-mode-signal-handling-4ejp
 
 ***
 
