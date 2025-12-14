@@ -298,12 +298,12 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/denoland/deno/pull/31602
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/whyang9701/the-difference-of-deno-and-node-handle-signals-in-watch-mode-kcm
-2. Progress: 
+2. Progress: https://dev.to/whyang9701/progress-update-of-deno-watch-mode-issue-464e
 3. Release: 
 
 ***
